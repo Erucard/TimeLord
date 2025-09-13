@@ -1,0 +1,2914 @@
+fileFormatVersion: 2
+guid: e5fc3d839c178b2419fe8b37d025064e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -817510538678278884
+    second: NornPresentEnemyh-SpritSheet_0
+  - first:
+      213: -200217985095088806
+    second: NornPresentEnemyh-SpritSheet_1
+  - first:
+      213: 4845179130248519347
+    second: NornPresentEnemyh-SpritSheet_2
+  - first:
+      213: -3031709647404369523
+    second: NornPresentEnemyh-SpritSheet_3
+  - first:
+      213: 5824953967971851789
+    second: NornPresentEnemyh-SpritSheet_4
+  - first:
+      213: 8862200072385711476
+    second: NornPresentEnemyh-SpritSheet_5
+  - first:
+      213: -8880461587924733288
+    second: NornPresentEnemyh-SpritSheet_6
+  - first:
+      213: 722241938703708749
+    second: NornPresentEnemyh-SpritSheet_7
+  - first:
+      213: 7654181722881939211
+    second: NornPresentEnemyh-SpritSheet_8
+  - first:
+      213: -2814409199493091629
+    second: NornPresentEnemyh-SpritSheet_9
+  - first:
+      213: -6158509992445030616
+    second: NornPresentEnemyh-SpritSheet_10
+  - first:
+      213: 1145335424830219673
+    second: NornPresentEnemyh-SpritSheet_11
+  - first:
+      213: 5905224705106894607
+    second: NornPresentEnemyh-SpritSheet_12
+  - first:
+      213: 2158735934664754732
+    second: NornPresentEnemyh-SpritSheet_13
+  - first:
+      213: 1586609675928584349
+    second: NornPresentEnemyh-SpritSheet_14
+  - first:
+      213: -8683491175889622414
+    second: NornPresentEnemyh-SpritSheet_15
+  - first:
+      213: 2621662238198899215
+    second: NornPresentEnemyh-SpritSheet_16
+  - first:
+      213: -7330568444122546402
+    second: NornPresentEnemyh-SpritSheet_17
+  - first:
+      213: 5106263744240719705
+    second: NornPresentEnemyh-SpritSheet_18
+  - first:
+      213: 8013671179041325864
+    second: NornPresentEnemyh-SpritSheet_19
+  - first:
+      213: -2888058134158050122
+    second: NornPresentEnemyh-SpritSheet_20
+  - first:
+      213: -1121340692073333964
+    second: NornPresentEnemyh-SpritSheet_21
+  - first:
+      213: -4921860274759072121
+    second: NornPresentEnemyh-SpritSheet_22
+  - first:
+      213: -6580157907473340928
+    second: NornPresentEnemyh-SpritSheet_23
+  - first:
+      213: -277637594599228342
+    second: NornPresentEnemyh-SpritSheet_24
+  - first:
+      213: -1982240842679788049
+    second: NornPresentEnemyh-SpritSheet_25
+  - first:
+      213: -1237814554163868288
+    second: NornPresentEnemyh-SpritSheet_26
+  - first:
+      213: -2874036164180303302
+    second: NornPresentEnemyh-SpritSheet_27
+  - first:
+      213: 3435258853776731262
+    second: NornPresentEnemyh-SpritSheet_28
+  - first:
+      213: -4476958049981134881
+    second: NornPresentEnemyh-SpritSheet_29
+  - first:
+      213: 571446040234762447
+    second: NornPresentEnemyh-SpritSheet_30
+  - first:
+      213: 4742974487288417730
+    second: NornPresentEnemyh-SpritSheet_31
+  - first:
+      213: -945562555178913821
+    second: NornPresentEnemyh-SpritSheet_32
+  - first:
+      213: -1811513053873086674
+    second: NornPresentEnemyh-SpritSheet_33
+  - first:
+      213: 4537032324912948095
+    second: NornPresentEnemyh-SpritSheet_34
+  - first:
+      213: 334868014526605185
+    second: NornPresentEnemyh-SpritSheet_35
+  - first:
+      213: -6617210170167974605
+    second: NornPresentEnemyh-SpritSheet_36
+  - first:
+      213: -3237769884674933653
+    second: NornPresentEnemyh-SpritSheet_37
+  - first:
+      213: -4179766239855642463
+    second: NornPresentEnemyh-SpritSheet_38
+  - first:
+      213: -8479580870450705634
+    second: NornPresentEnemyh-SpritSheet_39
+  - first:
+      213: -3873738820646507371
+    second: NornPresentEnemyh-SpritSheet_40
+  - first:
+      213: -1714897216361252797
+    second: NornPresentEnemyh-SpritSheet_41
+  - first:
+      213: -2842777869388765780
+    second: NornPresentEnemyh-SpritSheet_42
+  - first:
+      213: 2472417621955249676
+    second: NornPresentEnemyh-SpritSheet_43
+  - first:
+      213: -5879469218747681318
+    second: NornPresentEnemyh-SpritSheet_44
+  - first:
+      213: -1169667826919002789
+    second: NornPresentEnemyh-SpritSheet_45
+  - first:
+      213: 3273885331111804778
+    second: NornPresentEnemyh-SpritSheet_46
+  - first:
+      213: 3211152810975296910
+    second: NornPresentEnemyh-SpritSheet_47
+  - first:
+      213: -1822432004116351039
+    second: NornPresentEnemyh-SpritSheet_48
+  - first:
+      213: 7309115364708507704
+    second: NornPresentEnemyh-SpritSheet_49
+  - first:
+      213: -1113044595261321479
+    second: NornPresentEnemyh-SpritSheet_50
+  - first:
+      213: 7012022399314435134
+    second: NornPresentEnemyh-SpritSheet_51
+  - first:
+      213: -6415691887533712944
+    second: NornPresentEnemyh-SpritSheet_52
+  - first:
+      213: -4656313459637219371
+    second: NornPresentEnemyh-SpritSheet_53
+  - first:
+      213: 6854904717644210787
+    second: NornPresentEnemyh-SpritSheet_54
+  - first:
+      213: -7674435913313007380
+    second: NornPresentEnemyh-SpritSheet_55
+  - first:
+      213: -6599281884850245240
+    second: NornPresentEnemyh-SpritSheet_56
+  - first:
+      213: 6545669426052842641
+    second: NornPresentEnemyh-SpritSheet_57
+  - first:
+      213: 4176999304904163348
+    second: NornPresentEnemyh-SpritSheet_58
+  - first:
+      213: -1079979919189360311
+    second: NornPresentEnemyh-SpritSheet_59
+  - first:
+      213: -478331306912816750
+    second: NornPresentEnemyh-SpritSheet_60
+  - first:
+      213: 4533562265729679253
+    second: NornPresentEnemyh-SpritSheet_61
+  - first:
+      213: 6580285606346891230
+    second: NornPresentEnemyh-SpritSheet_62
+  - first:
+      213: -7397865617533890607
+    second: NornPresentEnemyh-SpritSheet_63
+  - first:
+      213: 7579224397617813179
+    second: NornPresentEnemyh-SpritSheet_64
+  - first:
+      213: -3442627942004911756
+    second: NornPresentEnemyh-SpritSheet_65
+  - first:
+      213: 3392561842318693131
+    second: NornPresentEnemyh-SpritSheet_66
+  - first:
+      213: 7414784247474944238
+    second: NornPresentEnemyh-SpritSheet_67
+  - first:
+      213: 9097939400332579537
+    second: NornPresentEnemyh-SpritSheet_68
+  - first:
+      213: -8656556733044455610
+    second: NornPresentEnemyh-SpritSheet_69
+  - first:
+      213: 924413356205487091
+    second: NornPresentEnemyh-SpritSheet_70
+  - first:
+      213: -2845288610184007166
+    second: NornPresentEnemyh-SpritSheet_71
+  - first:
+      213: -9109662146146559654
+    second: NornPresentEnemyh-SpritSheet_72
+  - first:
+      213: -6645057196184805677
+    second: NornPresentEnemyh-SpritSheet_73
+  - first:
+      213: 6433418745394564329
+    second: NornPresentEnemyh-SpritSheet_74
+  - first:
+      213: 1287616369455894909
+    second: NornPresentEnemyh-SpritSheet_75
+  - first:
+      213: 7509489115990862041
+    second: NornPresentEnemyh-SpritSheet_76
+  - first:
+      213: 8790832119015067128
+    second: NornPresentEnemyh-SpritSheet_77
+  - first:
+      213: 3284132978747855784
+    second: NornPresentEnemyh-SpritSheet_78
+  - first:
+      213: -2147940678737295393
+    second: NornPresentEnemyh-SpritSheet_79
+  - first:
+      213: -4294501703803635253
+    second: NornPresentEnemyh-SpritSheet_80
+  - first:
+      213: -1406359412768557448
+    second: NornPresentEnemyh-SpritSheet_81
+  - first:
+      213: 5792022899253929709
+    second: NornPresentEnemyh-SpritSheet_82
+  - first:
+      213: -8959413249472567773
+    second: NornPresentEnemyh-SpritSheet_83
+  - first:
+      213: -5976208517119763569
+    second: NornPresentEnemyh-SpritSheet_84
+  - first:
+      213: 413817058608777254
+    second: NornPresentEnemyh-SpritSheet_85
+  - first:
+      213: -7433647183835748594
+    second: NornPresentEnemyh-SpritSheet_86
+  - first:
+      213: 5483848944218515819
+    second: NornPresentEnemyh-SpritSheet_87
+  - first:
+      213: 2660519519557042422
+    second: NornPresentEnemyh-SpritSheet_88
+  - first:
+      213: -8555213921801368568
+    second: NornPresentEnemyh-SpritSheet_89
+  - first:
+      213: 4409113749902158842
+    second: NornPresentEnemyh-SpritSheet_90
+  - first:
+      213: 3285762661966547516
+    second: NornPresentEnemyh-SpritSheet_91
+  - first:
+      213: 6247396627616670557
+    second: NornPresentEnemyh-SpritSheet_92
+  - first:
+      213: 8544555913130851264
+    second: NornPresentEnemyh-SpritSheet_93
+  - first:
+      213: 4840382338120516480
+    second: NornPresentEnemyh-SpritSheet_94
+  - first:
+      213: -7586357448120582645
+    second: NornPresentEnemyh-SpritSheet_95
+  - first:
+      213: -6873018209957124190
+    second: NornPresentEnemyh-SpritSheet_96
+  - first:
+      213: -6468352153999139793
+    second: NornPresentEnemyh-SpritSheet_97
+  - first:
+      213: -2545620719498655050
+    second: NornPresentEnemyh-SpritSheet_98
+  - first:
+      213: 3922228886687676300
+    second: NornPresentEnemyh-SpritSheet_99
+  - first:
+      213: -9025886465400347100
+    second: NornPresentEnemyh-SpritSheet_100
+  - first:
+      213: -843572542262617190
+    second: NornPresentEnemyh-SpritSheet_101
+  - first:
+      213: -1384633861841859607
+    second: NornPresentEnemyh-SpritSheet_102
+  - first:
+      213: -5185496575699423101
+    second: NornPresentEnemyh-SpritSheet_103
+  - first:
+      213: 8063001667585200922
+    second: NornPresentEnemyh-SpritSheet_104
+  - first:
+      213: -3828319895102997219
+    second: NornPresentEnemyh-SpritSheet_105
+  - first:
+      213: -3266148715560881245
+    second: NornPresentEnemyh-SpritSheet_106
+  - first:
+      213: 6041820624291234732
+    second: NornPresentEnemyh-SpritSheet_107
+  - first:
+      213: -8975971718578540843
+    second: NornPresentEnemyh-SpritSheet_108
+  - first:
+      213: 4718131660956391225
+    second: NornPresentEnemyh-SpritSheet_109
+  - first:
+      213: 7159145351994908372
+    second: NornPresentEnemyh-SpritSheet_110
+  - first:
+      213: -7811445055503051906
+    second: NornPresentEnemyh-SpritSheet_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 651
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1561f51f7e97a4f0800000000000000
+      internalID: -817510538678278884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_1
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 651
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5543c8adcea83df0800000000000000
+      internalID: -200217985095088806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_2
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 651
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be59938fb88d3340800000000000000
+      internalID: 4845179130248519347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_3
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 651
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89765c63243de5d0800000000000000
+      internalID: -3031709647404369523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_4
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 651
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ed6fd95c466d050800000000000000
+      internalID: 5824953967971851789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_5
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 651
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dcdfa030cdcfa70800000000000000
+      internalID: 8862200072385711476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_6
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 651
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892be3a8c3342c480800000000000000
+      internalID: -8880461587924733288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 651
+        width: 45
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42f256773be50a00800000000000000
+      internalID: 722241938703708749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 558
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b075aae29bd193a60800000000000000
+      internalID: 7654181722881939211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_9
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 558
+        width: 58
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de6f939eb531f8d0800000000000000
+      internalID: -2814409199493091629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_10
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 558
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fce928ac3988aa0800000000000000
+      internalID: -6158509992445030616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_11
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 558
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9952da9208c05ef00800000000000000
+      internalID: 1145335424830219673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_12
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 558
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fd1c2059293f150800000000000000
+      internalID: 5905224705106894607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_13
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 558
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26409525ee55fd10800000000000000
+      internalID: 2158735934664754732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_14
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 558
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90cbe21815c40610800000000000000
+      internalID: 1586609675928584349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 558
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a2cda58ca0e7780800000000000000
+      internalID: -8683491175889622414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_16
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 465
+        width: 121
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02a6ec5ae3026420800000000000000
+      internalID: 2621662238198899215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_17
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 465
+        width: 110
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f336ec6d6944a90800000000000000
+      internalID: -7330568444122546402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_18
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 546
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9579cec32d71dd640800000000000000
+      internalID: 5106263744240719705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_19
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 534
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8234b85aa77463f60800000000000000
+      internalID: 8013671179041325864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_20
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 465
+        width: 63
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcf4d6bd6e8be7d0800000000000000
+      internalID: -2888058134158050122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_21
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 465
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b37c8e4923070f0800000000000000
+      internalID: -1121340692073333964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 465
+        width: 135
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78601e0482a02bbb0800000000000000
+      internalID: -4921860274759072121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_23
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 530
+        width: 32
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006e21f0f359ea4a0800000000000000
+      internalID: -6580157907473340928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_24
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 531
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c7e952412a52cf0800000000000000
+      internalID: -277637594599228342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 532
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feddcc8b47aad74e0800000000000000
+      internalID: -1982240842679788049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_26
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 534
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d0141a83662dee0800000000000000
+      internalID: -1237814554163868288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 465
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a322862065f5d18d0800000000000000
+      internalID: -2874036164180303302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_28
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 465
+        width: 62
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ca0ea0abd7caf20800000000000000
+      internalID: 3435258853776731262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 521
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd78c8c9f56aed1c0800000000000000
+      internalID: -4476958049981134881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 521
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc02f7c552f2ee700800000000000000
+      internalID: 571446040234762447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 494
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd0195ba2e62d140800000000000000
+      internalID: 4742974487288417730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_32
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 472
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef66a9addfa0e2f0800000000000000
+      internalID: -945562555178913821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_33
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 465
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f59eda9763cd6e0800000000000000
+      internalID: -1811513053873086674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 513
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73a6ec7cd6c6fe30800000000000000
+      internalID: 4537032324912948095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_35
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 492
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187af7c5fa0b5a400800000000000000
+      internalID: 334868014526605185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_36
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 495
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3352903e862fa24a0800000000000000
+      internalID: -6617210170167974605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_37
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 481
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c3e7fb1712113d0800000000000000
+      internalID: -3237769884674933653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_38
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 478
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8fb3d00cc7ef5c0800000000000000
+      internalID: -4179766239855642463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_39
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 440
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b8694002a725a80800000000000000
+      internalID: -8479580870450705634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_40
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 447
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c69ba0117bd3ac0800000000000000
+      internalID: -3873738820646507371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_41
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 420
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3483b7051167338e0800000000000000
+      internalID: -1714897216361252797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_42
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 432
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5adb7e69c6c88d0800000000000000
+      internalID: -2842777869388765780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 422
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c060f0d4abacf4220800000000000000
+      internalID: 2472417621955249676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 403
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad573b475ede76ea0800000000000000
+      internalID: -5879469218747681318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_45
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 418
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d2a4ffe4184cfe0800000000000000
+      internalID: -1169667826919002789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_46
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 398
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ff744ec5d2f6d20800000000000000
+      internalID: 3273885331111804778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_47
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 400
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dfda9d77e409c20800000000000000
+      internalID: 3211152810975296910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_48
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 410
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c777577fbb65b6e0800000000000000
+      internalID: -1822432004116351039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_49
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 372
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830ecc7e2b13f6560800000000000000
+      internalID: 7309115364708507704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_50
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 372
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fec74876dbad80f0800000000000000
+      internalID: -1113044595261321479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_51
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 372
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c183c8835bf4160800000000000000
+      internalID: 7012022399314435134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_52
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 372
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d992375832e6f6a0800000000000000
+      internalID: -6415691887533712944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_53
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 372
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df04732493716fb0800000000000000
+      internalID: -4656313459637219371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_54
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 372
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36225589583812f50800000000000000
+      internalID: 6854904717644210787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_55
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 372
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce84a7f923dee7590800000000000000
+      internalID: -7674435913313007380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_56
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 372
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881b4d81714aa64a0800000000000000
+      internalID: -6599281884850245240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_57
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 385
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194c30d99a3e6da50800000000000000
+      internalID: 6545669426052842641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_58
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 386
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410cdd3bcbea7f930800000000000000
+      internalID: 4176999304904163348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_59
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 384
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941c9284cf32301f0800000000000000
+      internalID: -1079979919189360311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_60
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 392
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291638ee530ac59f0800000000000000
+      internalID: -478331306912816750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_61
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 279
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fbeef5cd27aee30800000000000000
+      internalID: 4533562265729679253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_62
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 284
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf1ce625eed15b50800000000000000
+      internalID: 6580285606346891230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_63
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 298
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df01da9a60855990800000000000000
+      internalID: -7397865617533890607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_64
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 297
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6dbf4ee60de2960800000000000000
+      internalID: 7579224397617813179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_65
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 341
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47196f660245930d0800000000000000
+      internalID: -3442627942004911756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_66
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 306
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0353f1650dc41f20800000000000000
+      internalID: 3392561842318693131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_67
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 279
+        width: 51
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8f7e4ecfa96e660800000000000000
+      internalID: 7414784247474944238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_68
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 279
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d29ad08eaf524e70800000000000000
+      internalID: 9097939400332579537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_69
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 313
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6478ed4048bbdd780800000000000000
+      internalID: -8656556733044455610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_70
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 306
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3314abc0d24dc00800000000000000
+      internalID: 924413356205487091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_71
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 319
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202748285118388d0800000000000000
+      internalID: -2845288610184007166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_72
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 271
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a599c1b0b8af39180800000000000000
+      internalID: -9109662146146559654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_73
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 307
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de5045efa308c3a0800000000000000
+      internalID: -6645057196184805677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_74
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 292
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec05926348184950800000000000000
+      internalID: 6433418745394564329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_75
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 304
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71956414488ed110800000000000000
+      internalID: 1287616369455894909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_76
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 186
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d82c436090173860800000000000000
+      internalID: 7509489115990862041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_77
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 186
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdccf58c3f4ff970800000000000000
+      internalID: 8790832119015067128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_78
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 270
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a359694b85939d20800000000000000
+      internalID: 3284132978747855784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_79
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 268
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7804d355bf032e0800000000000000
+      internalID: -2147940678737295393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_80
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 271
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc97971247dd664c0800000000000000
+      internalID: -4294501703803635253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_81
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 263
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8763767b09b9b7ce0800000000000000
+      internalID: -1406359412768557448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_82
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 254
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de665f0b326616050800000000000000
+      internalID: 5792022899253929709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_83
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 263
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326624d5e15c9a380800000000000000
+      internalID: -8959413249472567773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_84
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 252
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b9969540e301da0800000000000000
+      internalID: -5976208517119763569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_85
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 186
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6288f5c1c6c2eb500800000000000000
+      internalID: 413817058608777254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_86
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 186
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0723ed754166d890800000000000000
+      internalID: -7433647183835748594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_87
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 186
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69ab026f8b8a1c40800000000000000
+      internalID: 5483848944218515819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_88
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 186
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0c03138601ce420800000000000000
+      internalID: 2660519519557042422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_89
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 215
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c8d8df346c54980800000000000000
+      internalID: -8555213921801368568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_90
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 186
+        width: 41
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb65355891503d30800000000000000
+      internalID: 4409113749902158842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_91
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 186
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a02ca7bbf599d20800000000000000
+      internalID: 3285762661966547516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_92
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 131
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53a018f12633b650800000000000000
+      internalID: 6247396627616670557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_93
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 131
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbb0adf45c549670800000000000000
+      internalID: 8544555913130851264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_94
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 132
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0838fb0571e7c2340800000000000000
+      internalID: 4840382338120516480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_95
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 132
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e32ad5818d7b690800000000000000
+      internalID: -7586357448120582645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_96
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 127
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7e6b45a522e90a0800000000000000
+      internalID: -6873018209957124190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_97
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 114
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c9fba9cfbcb36a0800000000000000
+      internalID: -6468352153999139793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_98
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 97
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba886161732cacd0800000000000000
+      internalID: -2545620719498655050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_99
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 93
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c877bce346e8e6630800000000000000
+      internalID: 3922228886687676300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_100
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4266ec6b41c9db280800000000000000
+      internalID: -9025886465400347100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_101
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bd9240e370b44f0800000000000000
+      internalID: -843572542262617190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_102
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb40f8b6dac8cce0800000000000000
+      internalID: -1384633861841859607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_103
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 36
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3807e6d965a6908b0800000000000000
+      internalID: -5185496575699423101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_104
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 30
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a135ccb0c4985ef60800000000000000
+      internalID: 8063001667585200922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_105
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 23
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d33d5b6531fdac0800000000000000
+      internalID: -3828319895102997219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_106
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 39
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a335694c0f4ca2d0800000000000000
+      internalID: -3266148715560881245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_107
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 38
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3028bc8dbd8d350800000000000000
+      internalID: 6041820624291234732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_108
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 38
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de6c285741fe6380800000000000000
+      internalID: -8975971718578540843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_109
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 0
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93754d67fbb2a7140800000000000000
+      internalID: 4718131660956391225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_110
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 9
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de9b0154c46a5360800000000000000
+      internalID: 7159145351994908372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NornPresentEnemyh-SpritSheet_111
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73524cdb1c289390800000000000000
+      internalID: -7811445055503051906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      NornPresentEnemyh-SpritSheet_0: -817510538678278884
+      NornPresentEnemyh-SpritSheet_1: -200217985095088806
+      NornPresentEnemyh-SpritSheet_10: -6158509992445030616
+      NornPresentEnemyh-SpritSheet_100: -9025886465400347100
+      NornPresentEnemyh-SpritSheet_101: -843572542262617190
+      NornPresentEnemyh-SpritSheet_102: -1384633861841859607
+      NornPresentEnemyh-SpritSheet_103: -5185496575699423101
+      NornPresentEnemyh-SpritSheet_104: 8063001667585200922
+      NornPresentEnemyh-SpritSheet_105: -3828319895102997219
+      NornPresentEnemyh-SpritSheet_106: -3266148715560881245
+      NornPresentEnemyh-SpritSheet_107: 6041820624291234732
+      NornPresentEnemyh-SpritSheet_108: -8975971718578540843
+      NornPresentEnemyh-SpritSheet_109: 4718131660956391225
+      NornPresentEnemyh-SpritSheet_11: 1145335424830219673
+      NornPresentEnemyh-SpritSheet_110: 7159145351994908372
+      NornPresentEnemyh-SpritSheet_111: -7811445055503051906
+      NornPresentEnemyh-SpritSheet_12: 5905224705106894607
+      NornPresentEnemyh-SpritSheet_13: 2158735934664754732
+      NornPresentEnemyh-SpritSheet_14: 1586609675928584349
+      NornPresentEnemyh-SpritSheet_15: -8683491175889622414
+      NornPresentEnemyh-SpritSheet_16: 2621662238198899215
+      NornPresentEnemyh-SpritSheet_17: -7330568444122546402
+      NornPresentEnemyh-SpritSheet_18: 5106263744240719705
+      NornPresentEnemyh-SpritSheet_19: 8013671179041325864
+      NornPresentEnemyh-SpritSheet_2: 4845179130248519347
+      NornPresentEnemyh-SpritSheet_20: -2888058134158050122
+      NornPresentEnemyh-SpritSheet_21: -1121340692073333964
+      NornPresentEnemyh-SpritSheet_22: -4921860274759072121
+      NornPresentEnemyh-SpritSheet_23: -6580157907473340928
+      NornPresentEnemyh-SpritSheet_24: -277637594599228342
+      NornPresentEnemyh-SpritSheet_25: -1982240842679788049
+      NornPresentEnemyh-SpritSheet_26: -1237814554163868288
+      NornPresentEnemyh-SpritSheet_27: -2874036164180303302
+      NornPresentEnemyh-SpritSheet_28: 3435258853776731262
+      NornPresentEnemyh-SpritSheet_29: -4476958049981134881
+      NornPresentEnemyh-SpritSheet_3: -3031709647404369523
+      NornPresentEnemyh-SpritSheet_30: 571446040234762447
+      NornPresentEnemyh-SpritSheet_31: 4742974487288417730
+      NornPresentEnemyh-SpritSheet_32: -945562555178913821
+      NornPresentEnemyh-SpritSheet_33: -1811513053873086674
+      NornPresentEnemyh-SpritSheet_34: 4537032324912948095
+      NornPresentEnemyh-SpritSheet_35: 334868014526605185
+      NornPresentEnemyh-SpritSheet_36: -6617210170167974605
+      NornPresentEnemyh-SpritSheet_37: -3237769884674933653
+      NornPresentEnemyh-SpritSheet_38: -4179766239855642463
+      NornPresentEnemyh-SpritSheet_39: -8479580870450705634
+      NornPresentEnemyh-SpritSheet_4: 5824953967971851789
+      NornPresentEnemyh-SpritSheet_40: -3873738820646507371
+      NornPresentEnemyh-SpritSheet_41: -1714897216361252797
+      NornPresentEnemyh-SpritSheet_42: -2842777869388765780
+      NornPresentEnemyh-SpritSheet_43: 2472417621955249676
+      NornPresentEnemyh-SpritSheet_44: -5879469218747681318
+      NornPresentEnemyh-SpritSheet_45: -1169667826919002789
+      NornPresentEnemyh-SpritSheet_46: 3273885331111804778
+      NornPresentEnemyh-SpritSheet_47: 3211152810975296910
+      NornPresentEnemyh-SpritSheet_48: -1822432004116351039
+      NornPresentEnemyh-SpritSheet_49: 7309115364708507704
+      NornPresentEnemyh-SpritSheet_5: 8862200072385711476
+      NornPresentEnemyh-SpritSheet_50: -1113044595261321479
+      NornPresentEnemyh-SpritSheet_51: 7012022399314435134
+      NornPresentEnemyh-SpritSheet_52: -6415691887533712944
+      NornPresentEnemyh-SpritSheet_53: -4656313459637219371
+      NornPresentEnemyh-SpritSheet_54: 6854904717644210787
+      NornPresentEnemyh-SpritSheet_55: -7674435913313007380
+      NornPresentEnemyh-SpritSheet_56: -6599281884850245240
+      NornPresentEnemyh-SpritSheet_57: 6545669426052842641
+      NornPresentEnemyh-SpritSheet_58: 4176999304904163348
+      NornPresentEnemyh-SpritSheet_59: -1079979919189360311
+      NornPresentEnemyh-SpritSheet_6: -8880461587924733288
+      NornPresentEnemyh-SpritSheet_60: -478331306912816750
+      NornPresentEnemyh-SpritSheet_61: 4533562265729679253
+      NornPresentEnemyh-SpritSheet_62: 6580285606346891230
+      NornPresentEnemyh-SpritSheet_63: -7397865617533890607
+      NornPresentEnemyh-SpritSheet_64: 7579224397617813179
+      NornPresentEnemyh-SpritSheet_65: -3442627942004911756
+      NornPresentEnemyh-SpritSheet_66: 3392561842318693131
+      NornPresentEnemyh-SpritSheet_67: 7414784247474944238
+      NornPresentEnemyh-SpritSheet_68: 9097939400332579537
+      NornPresentEnemyh-SpritSheet_69: -8656556733044455610
+      NornPresentEnemyh-SpritSheet_7: 722241938703708749
+      NornPresentEnemyh-SpritSheet_70: 924413356205487091
+      NornPresentEnemyh-SpritSheet_71: -2845288610184007166
+      NornPresentEnemyh-SpritSheet_72: -9109662146146559654
+      NornPresentEnemyh-SpritSheet_73: -6645057196184805677
+      NornPresentEnemyh-SpritSheet_74: 6433418745394564329
+      NornPresentEnemyh-SpritSheet_75: 1287616369455894909
+      NornPresentEnemyh-SpritSheet_76: 7509489115990862041
+      NornPresentEnemyh-SpritSheet_77: 8790832119015067128
+      NornPresentEnemyh-SpritSheet_78: 3284132978747855784
+      NornPresentEnemyh-SpritSheet_79: -2147940678737295393
+      NornPresentEnemyh-SpritSheet_8: 7654181722881939211
+      NornPresentEnemyh-SpritSheet_80: -4294501703803635253
+      NornPresentEnemyh-SpritSheet_81: -1406359412768557448
+      NornPresentEnemyh-SpritSheet_82: 5792022899253929709
+      NornPresentEnemyh-SpritSheet_83: -8959413249472567773
+      NornPresentEnemyh-SpritSheet_84: -5976208517119763569
+      NornPresentEnemyh-SpritSheet_85: 413817058608777254
+      NornPresentEnemyh-SpritSheet_86: -7433647183835748594
+      NornPresentEnemyh-SpritSheet_87: 5483848944218515819
+      NornPresentEnemyh-SpritSheet_88: 2660519519557042422
+      NornPresentEnemyh-SpritSheet_89: -8555213921801368568
+      NornPresentEnemyh-SpritSheet_9: -2814409199493091629
+      NornPresentEnemyh-SpritSheet_90: 4409113749902158842
+      NornPresentEnemyh-SpritSheet_91: 3285762661966547516
+      NornPresentEnemyh-SpritSheet_92: 6247396627616670557
+      NornPresentEnemyh-SpritSheet_93: 8544555913130851264
+      NornPresentEnemyh-SpritSheet_94: 4840382338120516480
+      NornPresentEnemyh-SpritSheet_95: -7586357448120582645
+      NornPresentEnemyh-SpritSheet_96: -6873018209957124190
+      NornPresentEnemyh-SpritSheet_97: -6468352153999139793
+      NornPresentEnemyh-SpritSheet_98: -2545620719498655050
+      NornPresentEnemyh-SpritSheet_99: 3922228886687676300
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

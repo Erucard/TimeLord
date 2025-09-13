@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{AC03BB2C-CA69-4E07-A576-C435DC18AB53}" SchemaVersion="119">
+	<SoundBanks>
+		<WorkUnit Name="main" ID="{AC03BB2C-CA69-4E07-A576-C435DC18AB53}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="main" ID="{91CC70CB-4326-4A39-916B-85DE1FDC47BA}">
+					<ObjectInclusionList>
+						<ObjectRef Name="UI" ID="{9E8E9916-A73C-4080-8D5C-A772499DA8D9}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Music" ID="{49AC8EEC-1A42-424D-8792-F110227BE10B}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Gameplay" ID="{0010CEAB-1DE5-460B-B6D0-9054F83281E1}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Interactables" ID="{2D5B7089-C617-49A1-B8AD-64360506A8C6}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Boss" ID="{B402A5AC-6CE1-49AF-AD6C-2A9B90572117}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Enemies" ID="{2EEC79AE-E0CA-49F4-9DE6-74DA31469D81}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Ambience" ID="{95F6FF67-3EA3-4A53-921D-A51160319E80}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Companion" ID="{E09351FC-E799-4BFB-9889-4EE96A824428}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player" ID="{2DAFAC50-BDE4-4FA1-8026-BB732B258C22}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

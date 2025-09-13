@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6088A32F-E152-435B-9E83-23A9EC009491}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="TimeLord" ID="{6088A32F-E152-435B-9E83-23A9EC009491}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Ambience" ID="{95F6FF67-3EA3-4A53-921D-A51160319E80}" ShortID="486410089">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="1"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="AmbienceStart" ID="{8EE1426D-11A7-4458-8805-1F992E55077C}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="1"/>
+								<Property Name="Inclusion" Type="bool" Value="False"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{136F4F2E-427A-4DA7-AD5C-945352FC1287}" ShortID="206630585">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="36"/>
+										<Property Name="SeekPercent" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{32982F2F-A2C8-42C7-8C4E-757584F40D05}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="45"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AmbienceMains" ID="{F233FA29-50CC-46CA-A5CA-202712CA94A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{7A6058D6-EABC-4519-BF60-BE4962662487}" ShortID="463520872">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AmbienceMains" ID="{F233FA29-50CC-46CA-A5CA-202712CA94A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="AmbienceStop" ID="{15F934A7-2A3C-40C9-90BA-1B7DB6F6EA53}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="1"/>
+								<Property Name="Inclusion" Type="bool" Value="False"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{3AD985DB-39B1-4376-B548-7EB7D92D45F4}" ShortID="703832757">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AmbienceMains" ID="{F233FA29-50CC-46CA-A5CA-202712CA94A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="MenuStart" ID="{657E2F2C-AD11-43A9-A14D-9A99F5E496DD}">
+							<ChildrenList>
+								<Action Name="" ID="{079A1548-6ECF-4081-8CD6-0D219E78C853}" ShortID="1058040446">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Menu" ID="{C637ED80-1E2E-408B-90DF-48D9A99C7486}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="MenuStop" ID="{EB1E0945-BBAC-4C3F-AB90-F176C9B00C08}">
+							<ChildrenList>
+								<Action Name="" ID="{EC816859-C6D7-4E79-A698-8FF62D8CB4F0}" ShortID="447248060">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Menu" ID="{C637ED80-1E2E-408B-90DF-48D9A99C7486}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Music" ID="{49AC8EEC-1A42-424D-8792-F110227BE10B}" ShortID="859165570">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="26"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="MusicStart" ID="{946117B9-BBF5-4FFD-9F58-82B3F5EED2EA}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="26"/>
+								<Property Name="Inclusion" Type="bool" Value="False"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{60EA10F0-D1FD-44DD-942B-5377038035B7}" ShortID="72089831">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music" ID="{233F68CB-18BF-4B10-A6C9-F3B2B5A350CE}" WorkUnitID="{21180C13-8E60-47FF-B218-FF4D5DA499F8}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="MusicStop" ID="{B755D9A7-58F8-49C0-8946-89F2F05C9770}">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool" Value="False"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{E2D91596-6431-47A8-BB32-D3DFE4B3FF33}" ShortID="53457544">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music" ID="{233F68CB-18BF-4B10-A6C9-F3B2B5A350CE}" WorkUnitID="{21180C13-8E60-47FF-B218-FF4D5DA499F8}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{2DAFAC50-BDE4-4FA1-8026-BB732B258C22}" ShortID="395823551">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="PlayerInit" ID="{D1F08C22-2B73-440E-8298-925F8329506F}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{46645372-B729-491B-86EE-3026A634DF08}" ShortID="476787886">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerSpawn" ID="{E0F6CFC6-745E-4E2D-9E5F-B79F10D7FEE0}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerLocomotion" ID="{698AB426-D877-4824-9199-07F9E3DFB889}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{FF6F0087-3E16-4FCA-9404-D67F0D6465BA}" ShortID="933493216">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerLocomotion" ID="{14535E1E-592F-49B7-A8B9-90B24B0B25E8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerAttackMelee" ID="{BAADBB50-BC10-441D-AAD2-616D3110EF77}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{28FBD83A-4929-4316-B3A9-CB2F7DC0EF4C}" ShortID="699415213">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerAttackMelee" ID="{4FF67625-967A-4140-981F-7ED900D0170B}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerAttackRanged" ID="{7C3A93F2-D9D0-400B-84BD-A5C21C199853}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{D7A10627-160F-4B11-BBCF-89C423732162}" ShortID="444177258">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerAttackRanged" ID="{878233F0-F56A-49FA-BE15-3B8E7C81A83B}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerDamaged" ID="{ADC2A8A0-A9DF-4D9C-B686-8069210E0D51}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{E120FD38-2CAE-4012-8108-484C3429562C}" ShortID="142714069">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerDamaged" ID="{4FE78F23-FCD8-4B35-8059-3A55B08B75DD}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerDeath" ID="{1806D47C-5809-4147-8F33-C7F38A003CE4}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="10"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{2B25E063-EB8E-452E-8AF8-C07DFB63D657}" ShortID="737851250">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerDeath" ID="{342D0565-2531-42E2-99ED-A763F72C7E00}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerAbilityFreeze" ID="{AA4AEF7C-1F88-4E13-93DC-F040EF5844CF}">
+							<ChildrenList>
+								<Action Name="" ID="{D99DE4A1-BE9E-4F73-9A92-1E6BE69D863B}" ShortID="3979937">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerAbilityFreeze" ID="{F72E2D63-65D0-4305-AD30-5AD019A02753}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{C0994BE7-5F64-423B-A030-DFD143D7A80E}" ShortID="612759233">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="TimeFrozen" ID="{DABAFBBE-F4E1-4C7C-9309-20379959C51C}" WorkUnitID="{1BC173B5-E619-4866-8A8E-20116B24F07B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerBlock" ID="{E738485C-959D-4EAB-B519-B2D7943F3874}">
+							<ChildrenList>
+								<Action Name="" ID="{32C77269-5DC8-453D-916E-D15772104F61}" ShortID="1069576163">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerBlock" ID="{7002756F-C72E-4BB5-9163-83F09EA60D14}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerJump" ID="{1F111F24-EA21-4E48-9A95-A1FF8C409D06}">
+							<ChildrenList>
+								<Action Name="" ID="{4B68777A-72AF-40B3-ACFF-EE7EE1458DDA}" ShortID="1032265666">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerJump" ID="{13A64570-D91A-4A95-A4D0-DE3B19E4BF40}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerLand" ID="{D06A97D6-4EEF-460C-AF1D-F6A03237E64C}">
+							<ChildrenList>
+								<Action Name="" ID="{C1ABD18C-EFFE-4209-B22E-727F67532900}" ShortID="682194326">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerLanding" ID="{8B03AD4D-9735-440C-A42E-EE898B6AE66A}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerLowHealth" ID="{119C964D-6589-4CE3-B340-AEB1BA3C67A9}">
+							<ChildrenList>
+								<Action Name="" ID="{D2F3CA43-DCC0-4745-82B0-69D0C17360CF}" ShortID="217156860">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerLowHealth" ID="{C67F3EC9-785E-4723-987E-C3F7C5210DC6}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerTimeUnfreeze" ID="{8CEFEC2B-10D9-42AA-8E3A-C6481CFBF545}">
+							<ChildrenList>
+								<Action Name="" ID="{D6A53364-1BDC-4680-8122-334993F752E7}" ShortID="821872273">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerAbilityUnfreeze" ID="{26CFB1ED-4C60-418F-B46C-2ADFD2BA6C20}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{4D79A420-4AE2-49E4-A3BF-52E9C2C90010}" ShortID="274435881">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="TimeNormal" ID="{AD8DBDCD-E8C3-478C-9576-EE5F9EBB04AF}" WorkUnitID="{1BC173B5-E619-4866-8A8E-20116B24F07B}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlayerDash" ID="{067A39C4-94A8-412E-AF39-C6A52BE837E9}">
+							<ChildrenList>
+								<Action Name="" ID="{5BE317E7-37FB-45CF-A077-79624BEF95EE}" ShortID="445401688">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlayerDash" ID="{A51C54C0-F9CD-406E-9612-991B880C481C}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Enemies" ID="{2EEC79AE-E0CA-49F4-9DE6-74DA31469D81}" ShortID="155382659">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="6"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="EnemyWalking" ID="{5F65C9B9-DD25-440C-B437-7BF3A06AE7A3}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="6"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{2CF369BE-1C5B-44E4-8315-60BDEF726FED}" ShortID="648043967">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyWalking" ID="{56B7E69F-A0F9-4D29-9710-3E9CB65160A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EnemyAttack" ID="{F8E871AD-F496-44DA-8C24-AB172C7449F6}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="6"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{F4BB7646-DA54-4F44-96C6-66F01FE415B1}" ShortID="504324607">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyAttack" ID="{CF2268D1-7430-4DC8-BE05-E7A12EACF1DF}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EnemyDamaged" ID="{465E2BBA-06CF-4CC4-8E76-97A8A5880C18}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="6"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{BCAABDB0-FAB0-47D4-95BB-F0B47778D3E2}" ShortID="192375645">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyDamaged" ID="{50CE0F29-276D-4D30-AC15-7690B3CE9279}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EnemyDeath" ID="{1648056A-39DA-4A20-AC0D-559DCE971EC7}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="6"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{BC5B538C-D64B-4587-802E-B18E0C60B14A}" ShortID="601292000">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyDeath" ID="{D3903A86-3CE1-4143-BD38-2E858027E737}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EnemyEmote" ID="{E621BF1B-F312-492F-96A0-9A8E42DDABEA}">
+							<ChildrenList>
+								<Action Name="" ID="{1AC7AA73-3BE4-4E9A-8B95-B18568042D1E}" ShortID="807284126">
+									<PropertyList>
+										<Property Name="Probability" Type="Real64" Value="0.01"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyEmote" ID="{80E0DBCC-1F55-4332-BF16-0B21823532B3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EnemyLocomotion" ID="{B96528B1-0730-4DAA-BE13-B2AC81E97DC4}">
+							<ChildrenList>
+								<Action Name="" ID="{68DDC654-3BEA-47F6-9154-01558BF8E8F9}" ShortID="186878676">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyLoco" ID="{D80882FE-A0AA-4A72-904B-ED67ECDB4E37}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Boss" ID="{B402A5AC-6CE1-49AF-AD6C-2A9B90572117}" ShortID="224916978">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="BossAttackMelee" ID="{167F0ED3-229E-49B0-A2D4-7C266FF039E5}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="4"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{BBB02D87-B1AB-49AA-BD68-80E919C09D37}" ShortID="17014788">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossAttackMelee" ID="{B9596097-9018-4E25-A1DB-6180C152C7D8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossAttackRanged" ID="{023B3DA8-CBC8-4497-B40B-29F8CD2A3B02}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="4"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{3AD01652-0C37-4BA9-B06A-D037BF4FCD06}" ShortID="755153086">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossAttackRanged" ID="{420D8824-C40A-44BB-8BE8-64BBE2631931}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossInit" ID="{160ADB47-8B8B-4608-B67E-6FD80AA6AE45}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="4"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{D021CEB4-2BE3-4837-8C5B-E917AD240031}" ShortID="158792870">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossLocomotion" ID="{BAF19F27-56D2-4A13-B63D-B713342915F8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossDeath" ID="{8511381C-D45C-4776-AD3C-42BFE615D8FB}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="4"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{5E732D07-9FAF-48D5-BBE1-1D335904A2EE}" ShortID="59729543">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossDeath" ID="{5CB5409A-CD53-4BF9-9A57-53142DE0156A}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{F233348A-92D7-40A8-94D1-32C7CD4B74A8}" ShortID="855983359">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossLocomotion" ID="{BAF19F27-56D2-4A13-B63D-B713342915F8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{B835688A-6A63-4DD3-A956-C48A6F3D6A8E}" ShortID="211574338">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossEmote" ID="{654A64D0-6C83-47EF-BD09-1677CAEA457D}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossDamaged" ID="{E836396F-904E-49F6-8BDE-4A0791304903}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="4"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{05030050-E32E-4313-93B7-D3F761DA027D}" ShortID="901346074">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossDamaged" ID="{525F4D66-04F1-4B4E-9E05-7A23AA4DBF13}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossLocomotion" ID="{E18E28E4-CE6F-46A2-8A0F-F340C041E0FE}">
+							<ChildrenList>
+								<Action Name="" ID="{DA7D292D-C671-4C0A-AE52-EBDEB38C4332}" ShortID="523364593">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossLocomotion" ID="{BAF19F27-56D2-4A13-B63D-B713342915F8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{279F0E39-650E-4331-8B21-3BAD8BD55253}" ShortID="646432165">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossEmote" ID="{654A64D0-6C83-47EF-BD09-1677CAEA457D}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossProjectileFire" ID="{C94C9A10-5F92-4607-A467-5E6551E17248}">
+							<ChildrenList>
+								<Action Name="" ID="{3DFC3ED7-AD71-4877-897D-9DE4EAD8C1E7}" ShortID="1040026616">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossProjectileFire" ID="{B4D25902-0B39-40DB-ABD6-72047480096D}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossProjectileHit" ID="{916908C1-5010-441C-8266-63E23E9C5D85}">
+							<ChildrenList>
+								<Action Name="" ID="{69FCDC51-9143-4EEE-9CFF-C31476C732CA}" ShortID="491811004">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossProjectileHit" ID="{D9864E05-3ADC-45A6-B810-DBC6DD752523}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{35355B69-39F0-48EF-86F6-A58BBE2250AB}" ShortID="639284484">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossProjectileMovement" ID="{769C0DA7-8C7B-4326-9BD3-6DEE9732B511}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossProjectileMovement" ID="{C0AAC206-1A84-45A9-9C55-126B045E326D}">
+							<ChildrenList>
+								<Action Name="" ID="{77CC12DF-346A-409B-8528-4EC320CEAAA5}" ShortID="114053009">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossProjectileMovement" ID="{769C0DA7-8C7B-4326-9BD3-6DEE9732B511}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BossEmote" ID="{A9A9FE11-AC83-43A4-9EFC-CCED131165ED}">
+							<ChildrenList>
+								<Action Name="" ID="{0E5AE6A7-63D5-4714-8348-A18100D4CEC5}" ShortID="739116797">
+									<PropertyList>
+										<Property Name="Probability" Type="Real64" Value="0.01"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BossEmote" ID="{654A64D0-6C83-47EF-BD09-1677CAEA457D}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Gameplay" ID="{0010CEAB-1DE5-460B-B6D0-9054F83281E1}" ShortID="606747563">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="15"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="GameOver" ID="{CA952FEC-C929-4C4A-B953-4F0A6F4D0BB1}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="15"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{CBAF4218-C458-4346-BCED-B59FAF259800}" ShortID="941805714">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GameOver" ID="{E14A87BA-1A6A-4CE0-9DC2-12B2B8F0F6CA}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GameWin" ID="{02FDC0CD-0877-4ED4-9E3E-0C01FFCE4995}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="15"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{F80CC3AD-DC7D-4884-8383-3CD8D8284173}" ShortID="820419035">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GameWin" ID="{2E8C2254-5CE0-462F-8987-4224B0E26574}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GameShift" ID="{38F38C08-E332-43C0-A517-FD6314B88761}">
+							<ChildrenList>
+								<Action Name="" ID="{BF7447B6-0AD3-4D36-ADFE-D36A1950E379}" ShortID="446631680">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GameShift" ID="{0D30D21D-0EB6-4CD8-915D-4193F6CD62A9}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GameStop" ID="{2F50E19F-01C0-47D1-AD95-658BFC0FBCDD}">
+							<ChildrenList>
+								<Action Name="" ID="{A363D5F4-F9FB-45ED-BB1B-CD22A6A29DE9}" ShortID="378242516">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AmbienceMains" ID="{F233FA29-50CC-46CA-A5CA-202712CA94A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{86E47B28-7B40-40A3-AD8F-47470A3BDDC2}" ShortID="404695557">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music" ID="{233F68CB-18BF-4B10-A6C9-F3B2B5A350CE}" WorkUnitID="{21180C13-8E60-47FF-B218-FF4D5DA499F8}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GameStart" ID="{280231F3-E27D-4C63-A05C-82E29824BF09}">
+							<ChildrenList>
+								<Action Name="" ID="{27E1758B-7853-4B32-919E-8D33E9A57BC9}" ShortID="308512640">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="AmbienceMains" ID="{F233FA29-50CC-46CA-A5CA-202712CA94A3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{7057092D-4048-4B69-8151-562C6AABB878}" ShortID="157536191">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music" ID="{233F68CB-18BF-4B10-A6C9-F3B2B5A350CE}" WorkUnitID="{21180C13-8E60-47FF-B218-FF4D5DA499F8}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{CBF9B478-1845-4B25-83A6-E15B9BF21F01}" ShortID="395203146">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Menu" ID="{C637ED80-1E2E-408B-90DF-48D9A99C7486}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="GameLowTime" ID="{7BA49A97-B746-4E11-89C7-FB3C790A8F5E}">
+							<ChildrenList>
+								<Action Name="" ID="{9034C59C-2E74-4CE2-B059-BE26A14D61C9}" ShortID="300010544">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GameLowTime" ID="{EE835863-2150-42BC-9709-3F56E30C9FD1}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{9E8E9916-A73C-4080-8D5C-A772499DA8D9}" ShortID="465117937">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="ButtonPress1" ID="{385C3836-8015-42D2-BAA4-48660474A01A}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="8"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{E97F4E33-A361-458A-87BE-4C00C7D132D3}" ShortID="434753700">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ButtonPress1" ID="{541C7756-8F93-405D-A069-486DB37F384A}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ButtonPress2" ID="{994F770C-3FFC-4697-B7C1-1949B3780434}">
+							<ChildrenList>
+								<Action Name="" ID="{49FAF174-B9C8-45F2-8B2D-D60D2E2921AE}" ShortID="1067238771">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ButtonPress2" ID="{7C47A87C-8236-4B49-8626-B9B824EE0535}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ButtonHover" ID="{54DD18C9-2974-4FAB-B266-DBB8503047CD}">
+							<ChildrenList>
+								<Action Name="" ID="{DFDA5E48-4801-46B7-A232-F863B11C9EAF}" ShortID="653809465">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ButtonHover" ID="{3E0CA2E8-E958-4F6C-AA34-C23F5E565DC8}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Interactables" ID="{2D5B7089-C617-49A1-B8AD-64360506A8C6}" ShortID="355583208">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="24"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Checkpoint" ID="{86F25D12-ACE7-4A25-98A5-DC4CA872393C}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="24"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{C62EDD39-4B39-4C10-80A9-9C96824A4B44}" ShortID="752302497">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Checkpoint" ID="{B2DBAE6B-AD78-4F73-A4C4-D23D451AE704}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Breakable" ID="{6D0F931C-FB30-4500-AFD4-962C58D65FC0}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="24"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{80959BED-9F5B-43E3-9E8F-1B271CD03337}" ShortID="131300744">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Breakable" ID="{C6CED8FC-3FCC-411F-99FF-D6D2E8ED39C9}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="FinalDoor" ID="{D7A37338-1716-4923-B1B8-4926DC5C7E9B}">
+							<ChildrenList>
+								<Action Name="" ID="{3516836C-5A13-43C4-A2E9-2D8C4021652A}" ShortID="41909674">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="FinalDoor" ID="{6908B202-A10F-4634-B749-BB0E5A4CA7A4}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SmallClock" ID="{EF40FCEF-86C1-4FA8-9140-00AE62807E10}">
+							<ChildrenList>
+								<Action Name="" ID="{9EF18030-5B7B-41E7-9E9A-9F5D29C9C94A}" ShortID="753116303">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SmallClock" ID="{411627A1-DDA6-4B4E-A39E-74B71B789FD3}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Companion" ID="{E09351FC-E799-4BFB-9889-4EE96A824428}" ShortID="472604900">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="23"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="CompanionAttack" ID="{F55CEA19-FBF0-4443-80E6-42DA1F92E332}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="23"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{501A13C5-20CA-49FA-BB80-E8CD0CAB5C9E}" ShortID="905153899">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionAttackMelee" ID="{C6AA1820-3372-4EB3-90E2-703C54879BC7}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="CompanionDamaged" ID="{E8594CDB-9397-41E2-98F2-1A42C7C5CA0F}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="23"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{1F4BE77D-4E79-4F5D-B167-BA74CE25C0EB}" ShortID="193217331">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionDamaged" ID="{8CBED4BA-E8FE-43D9-A45B-D7833083AE96}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="CompanionDeath" ID="{12A7E375-C9AA-4BCF-8CCF-86B5DACC4FF1}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="23"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{843B5836-6CDD-4F8C-90E4-96234391A623}" ShortID="1006154265">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionDeath" ID="{4F91522A-9F13-4568-9BBD-40B922B53622}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="CompanionLocomotion" ID="{DCD4DB9B-FE57-4046-BC94-945535DA3378}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="23"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{7D4C4D89-5694-4A45-B713-61DFFDEA3C15}" ShortID="193953452">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionLocomotion" ID="{540C1E51-3330-45FB-95AA-2A3A727D2923}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="CompanionJump" ID="{68E920E3-7148-41A1-B135-F8A04F87414F}">
+							<ChildrenList>
+								<Action Name="" ID="{9544A8FD-DEB4-47D9-B41A-6F8908BEBDAA}" ShortID="344090726">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionJump" ID="{BCA8D8FE-EC23-432D-BBF8-AC297CDC6158}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="CompanionLand" ID="{FF88AE9D-5D67-4236-867B-D0A1A8D70B82}">
+							<ChildrenList>
+								<Action Name="" ID="{DEBBD51A-DB8C-4333-AC45-9EF12888712C}" ShortID="389639350">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CompanionLanding" ID="{CF56EFE9-1342-4A07-9876-98C356D22501}" WorkUnitID="{C127243F-CD39-430E-9FD0-3F618DD6F14C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

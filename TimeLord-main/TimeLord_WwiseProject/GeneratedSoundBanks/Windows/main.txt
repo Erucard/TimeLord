@@ -1,0 +1,177 @@
+Event	ID	Name			Wwise Object Path	Notes
+	39258001	CompanionDeath			\TimeLord\Companion\CompanionDeath	
+	370198400	SmallClock			\TimeLord\Interactables\SmallClock	
+	612075679	Checkpoint			\TimeLord\Interactables\Checkpoint	
+	708819110	PlayerLowHealth			\TimeLord\Player\PlayerLowHealth	
+	748400492	PlayerInit			\TimeLord\Player\PlayerInit	
+	846198821	PlayerLand			\TimeLord\Player\PlayerLand	
+	961854946	BossEmote			\TimeLord\Boss\BossEmote	
+	1074254744	MenuStop			\TimeLord\Ambience\MenuStop	
+	1168024830	BossAttackMelee			\TimeLord\Boss\BossAttackMelee	
+	1447920996	MenuStart			\TimeLord\Ambience\MenuStart	
+	1473573677	GameShift			\TimeLord\Gameplay\GameShift	
+	1481017468	BossDeath			\TimeLord\Boss\BossDeath	
+	1528642147	PlayerAttackRanged			\TimeLord\Player\PlayerAttackRanged	
+	1547116521	CompanionJump			\TimeLord\Companion\CompanionJump	
+	1638984269	CompanionAttack			\TimeLord\Companion\CompanionAttack	
+	1656947812	PlayerDeath			\TimeLord\Player\PlayerDeath	
+	1776280627	GameWin			\TimeLord\Gameplay\GameWin	
+	1846499130	CompanionLocomotion			\TimeLord\Companion\CompanionLocomotion	
+	1910854296	GameLowTime			\TimeLord\Gameplay\GameLowTime	
+	2001717641	EnemyEmote			\TimeLord\Enemies\EnemyEmote	
+	2144693767	EnemyAttack			\TimeLord\Enemies\EnemyAttack	
+	2343802269	PlayerLocomotion			\TimeLord\Player\PlayerLocomotion	
+	2409465559	GameStop			\TimeLord\Gameplay\GameStop	
+	2425977305	PlayerBlock			\TimeLord\Player\PlayerBlock	
+	2432628821	BossLocomotion			\TimeLord\Boss\BossLocomotion	
+	2525052962	PlayerDash			\TimeLord\Player\PlayerDash	
+	2672664372	BossInit			\TimeLord\Boss\BossInit	
+	2682954982	CompanionLand			\TimeLord\Companion\CompanionLand	
+	2885679139	BossProjectileFire			\TimeLord\Boss\BossProjectileFire	
+	2952339444	ButtonPress2			\TimeLord\UI\ButtonPress2	
+	2952339447	ButtonPress1			\TimeLord\UI\ButtonPress1	
+	2974701036	EnemyDamaged			\TimeLord\Enemies\EnemyDamaged	
+	3030856804	EnemyLocomotion			\TimeLord\Enemies\EnemyLocomotion	
+	3035572085	ButtonHover			\TimeLord\UI\ButtonHover	
+	3131012571	BossAttackRanged			\TimeLord\Boss\BossAttackRanged	
+	3249137159	EnemyDeath			\TimeLord\Enemies\EnemyDeath	
+	3344349745	PlayerTimeUnfreeze			\TimeLord\Player\PlayerTimeUnfreeze	
+	3420729706	CompanionDamaged			\TimeLord\Companion\CompanionDamaged	
+	3624564103	BossDamaged			\TimeLord\Boss\BossDamaged	
+	3746717664	EnemyWalking			\TimeLord\Enemies\EnemyWalking	
+	3758720450	Breakable			\TimeLord\Interactables\Breakable	
+	3977202662	PlayerAttackMelee			\TimeLord\Player\PlayerAttackMelee	
+	4008126242	PlayerJump			\TimeLord\Player\PlayerJump	
+	4055688079	PlayerDamaged			\TimeLord\Player\PlayerDamaged	
+	4058101365	GameStart			\TimeLord\Gameplay\GameStart	
+	4137697555	FinalDoor			\TimeLord\Interactables\FinalDoor	
+	4138701998	BossProjectileHit			\TimeLord\Boss\BossProjectileHit	
+	4158285989	GameOver			\TimeLord\Gameplay\GameOver	
+	4227081736	BossProjectileMovement			\TimeLord\Boss\BossProjectileMovement	
+	4258961229	PlayerAbilityFreeze			\TimeLord\Player\PlayerAbilityFreeze	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3143981078	SurfaceSwitch			\Default Work Unit\SurfaceSwitch	
+	3950492044	LocationSwitch			\Default Work Unit\LocationSwitch	
+
+Switch	ID	Name	Switch Group			Notes
+	1216965916	Stone	SurfaceSwitch			
+	2058049674	Wood	SurfaceSwitch			
+	4248645337	Grass	SurfaceSwitch			
+	129146593	Castle	LocationSwitch			
+	491961918	Forest	LocationSwitch			
+	1560169506	Boss	LocationSwitch			
+	2607556080	Menu	LocationSwitch			
+	3817728376	Future	LocationSwitch			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2303860611	BossSpeed			\Default Work Unit\BossSpeed	
+
+Effect plug-ins	ID	Name	Type				Notes
+	958803326	BossDIST	Wwise Guitar Distortion			
+	1416967478	All_Buttons_IN	Wwise Compressor			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	8553583	EXP [2025-05-27 114235]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_0895F1C6.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]		6279
+	18312362	EXP [2025-05-30 171750]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-30 171750]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDeath\EXP [2025-05-30 171750]		15850
+	25495489	EXP [2025-05-27 163853]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 163853]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossDamaged\EXP [2025-05-27 163853]		5640
+	34036567	EXP 4 [2025-05-27 162515]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 4 [2025-05-27 162515]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileHit\EXP 4 [2025-05-27 162515]		12653
+	34445641	EXP [2025-05-27 114739]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114739]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerLowHealth\EXP [2025-05-27 114739]		7282
+	36605020	EXP [2025-05-27 114311]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114311]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114311]		5466
+	76300061	EXPAMB [2025-05-27 121207]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXPAMB [2025-05-27 121207]_314DCA87.wem		\Actor-Mixer Hierarchy\TimeLord\Ambience\AmbienceMains\AmbienceCastle\EXPAMB [2025-05-27 121207]		841237
+	80376151	EXP [2025-05-27 114235]_04	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_4A3498B7.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_04		8198
+	82880604	EXP [2025-05-27 112108]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112108]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\CompanionDamaged\EXP [2025-05-27 112108]		6794
+	83707118	Outside	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\Outside_56CEF360.wem		\Interactive Music Hierarchy\TimeLordMusic\Music\MusicForest\MusicForest\Outside		1469485
+	96968799	EXP 3 [2025-05-27 114041]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114041]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLocomotion\StoneWalking\EXP 3 [2025-05-27 114041]		4071
+	101188165	EXP 3 [2025-05-27 114050]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114050]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLocomotion\StoneWalking\EXP 3 [2025-05-27 114050]		2751
+	107781905	EXP [2025-05-27 114938]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114938]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\UI\ButtonPress1\EXP [2025-05-27 114938]		2580
+	114986764	EXP [2025-05-27 114453]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114453]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDeath\EnemyDeath\EXP [2025-05-27 114453]		33960
+	121850830	EXPAMB [2025-05-27 120511]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXPAMB [2025-05-27 120511]_EF0BE739.wem		\Actor-Mixer Hierarchy\TimeLord\Ambience\AmbienceMains\AmbienceForest\EXPAMB [2025-05-27 120511]		323604
+	125632058	EXP [2025-05-27 163856]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 163856]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossDamaged\EXP [2025-05-27 163856]		6487
+	127853083	EXP [2025-05-27 112051]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112051]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerBlock\EXP [2025-05-27 112051]		9934
+	128145155	EXP 4 [2025-05-27 162539]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 4 [2025-05-27 162539]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileHit\EXP 4 [2025-05-27 162539]		12585
+	134682023	EXP [2025-05-27 111923]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 111923]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackMelee\EXP [2025-05-27 111923]		8590
+	139292006	EXP [2025-05-27 114644]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114644]_89AC1F1E.wem		\Actor-Mixer Hierarchy\TimeLord\Interactables\SmallClock\EXP [2025-05-27 114644]		8956
+	143353966	EXP 4 [2025-05-27 162519]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 4 [2025-05-27 162519]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileHit\EXP 4 [2025-05-27 162519]		12696
+	144436738	EXP [2025-05-27 114416]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114416]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDamaged\EXP [2025-05-27 114416]		7315
+	168136545	EXP 3 [2025-05-27 114032]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114032]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLanding\StoneLand\StoneLand_01\EXP 3 [2025-05-27 114032]		3952
+	191433510	EXP 4 [2025-05-27 162416]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 4 [2025-05-27 162416]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileFire\EXP 4 [2025-05-27 162416]		28851
+	194152259	EXP 6 [2025-05-29 112233]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 6 [2025-05-29 112233]_56CEF360.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyLoco\EXP 6 [2025-05-29 112233]		70892
+	195500610	EXP [2025-05-27 122141]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 122141]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\CompanionAttackMelee\EXP [2025-05-27 122141]		9041
+	197009554	EXP 0008 [2025-05-27 112114]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 0008 [2025-05-27 112114]_5030AF85.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDeath\EXP 0008 [2025-05-27 112114]		12158
+	227732912	EXP [2025-05-27 114308]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114308]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114308]		3441
+	241032543	Future	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\Future_56CEF360.wem		\Interactive Music Hierarchy\TimeLordMusic\Music\MusicFuture\MusicFuture\Future		1435279
+	255185264	EXP 3 [2025-05-27 113559]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113559]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLocomotion\GrassWalking\EXP 3 [2025-05-27 113559]		5537
+	263867939	EXP [2025-05-27 114235]_06	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_5EF8CFF4.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_06		7362
+	272677129	EXP [2025-05-27 114601]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114601]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Interactables\FinalDoor\EXP [2025-05-27 114601]		53277
+	274891230	Castle	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\Castle_56CEF360.wem		\Interactive Music Hierarchy\TimeLordMusic\Music\MusicCastle\MusicCastle\Castle		1469934
+	287654144	EXP [2025-05-27 112256]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112256]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAbilityUnfreeze\EXP [2025-05-27 112256]		29271
+	295067343	EXP 3 [2025-05-27 112001]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 112001]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackRanged\EXP 3 [2025-05-27 112001]		16022
+	298777150	EXP [2025-05-27 114737]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114737]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerLowHealth\EXP [2025-05-27 114737]		7710
+	316752428	EXP [2025-05-27 114310]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114310]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114310]		3516
+	319616952	EXP 0008 [2025-05-27 112114]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 0008 [2025-05-27 112114]_9F101E3C.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\CompanionDeath\EXP 0008 [2025-05-27 112114]		12115
+	351797744	EXP [2025-05-27 112102]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112102]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDamaged\EXP [2025-05-27 112102]		7483
+	368680117	EXP [2025-05-27 114305]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114305]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114305]		2813
+	382227984	EXP [2025-05-27 114205]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114205]_71D2AD33.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDash\EXP [2025-05-27 114205]		5798
+	386140568	EXP 3 [2025-05-27 113553]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113553]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLanding\GrassLand\GrassLand_01\EXP 3 [2025-05-27 113553]		4786
+	401037668	EXP [2025-05-27 113206]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 113206]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerSpawn\EXP [2025-05-27 113206]		33477
+	405842343	EXP [2025-05-27 114201]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114201]_4935415C.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDash\EXP [2025-05-27 114201]		3852
+	409840604	EXP 3 [2025-05-27 113556]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113556]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLocomotion\GrassWalking\EXP 3 [2025-05-27 113556]		4612
+	423421773	EXP 3 [2025-05-27 164025]_01	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 164025]_97A4E16F.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossEmote\EXP 3 [2025-05-27 164025]_01		85674
+	426314682	EXP [2025-05-27 111925]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 111925]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackMelee\EXP [2025-05-27 111925]		10409
+	435519949	EXP [2025-05-27 122139]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 122139]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\CompanionAttackMelee\EXP [2025-05-27 122139]		9012
+	447049533	EXP [2025-05-27 114235]_05	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_D8C1A924.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_05		9111
+	450425556	EXP [2025-05-27 114306]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114306]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114306]		5241
+	452900050	EXP 3 [2025-05-27 112007]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 112007]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackRanged\EXP 3 [2025-05-27 112007]		18589
+	456682959	EXP 3 [2025-05-27 113800]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113800]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLocomotion\WoodWalking\EXP 3 [2025-05-27 113800]		4625
+	475755982	EXP [2025-05-27 114313]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114313]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyEmote\EXP [2025-05-27 114313]		3817
+	488805295	EXP 3 [2025-05-27 113601]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113601]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLanding\GrassLand\GrassLand_02\EXP 3 [2025-05-27 113601]		4963
+	497860357	EXP 3 [2025-05-27 114024]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114024]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionJump\StoneJump\StoneJump\EXP 3 [2025-05-27 114024]		3974
+	511038418	EXPAMB [2025-05-27 150033]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXPAMB [2025-05-27 150033]_32605EEA.wem		\Actor-Mixer Hierarchy\TimeLord\Ambience\AmbienceMains\AmbienceFuture\EXPAMB [2025-05-27 150033]		419263
+	545462950	EXP [2025-05-27 114417]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114417]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDamaged\EXP [2025-05-27 114417]		7482
+	553848526	EXP 3 [2025-05-27 113551]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113551]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerJump\GrassJump\GrassJump\EXP 3 [2025-05-27 113551]		5380
+	571618953	EXP 2 [2025-05-27 113758]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113758]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerJump\WoodJump\WoodJump\EXP 2 [2025-05-27 113758]		3539
+	591744564	EXP [2025-05-27 114418]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114418]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDamaged\EXP [2025-05-27 114418]		6895
+	604555629	EXP [2025-05-27 111927]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 111927]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackMelee\EXP [2025-05-27 111927]		8266
+	607038983	EXP 2 [2025-05-27 113802]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113802]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLanding\WoodLand\WoodLand\EXP 2 [2025-05-27 113802]		4208
+	641987603	EXP 5 [2025-05-27 162415]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 5 [2025-05-27 162415]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileFire\EXP 5 [2025-05-27 162415]		30103
+	649676001	EXP 3 [2025-05-27 114038]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114038]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionJump\StoneJump\StoneJump_02\EXP 3 [2025-05-27 114038]		3503
+	655995574	EXP [2025-05-27 164545]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 164545]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossDeath\EXP [2025-05-27 164545]		119723
+	659976977	EXP 3 [2025-05-27 114029]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114029]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionJump\StoneJump\StoneJump\EXP 3 [2025-05-27 114029]		3699
+	666296546	EXP 2 [2025-05-27 112127]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 112127]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDamaged\EXP 2 [2025-05-27 112127]		6995
+	666516970	EXPAMB [2025-05-27 120511]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXPAMB [2025-05-27 120511]_1899CF0E.wem		\Actor-Mixer Hierarchy\TimeLord\Ambience\Menu\EXPAMB [2025-05-27 120511]		309004
+	666616467	EXP [2025-05-27 114235]_01	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_D28263EA.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_01		6437
+	670070136	EXP 4 [2025-05-27 162413]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 4 [2025-05-27 162413]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileFire\EXP 4 [2025-05-27 162413]		31591
+	695966575	EXP [2025-05-27 112049]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112049]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerBlock\EXP [2025-05-27 112049]		8056
+	732120737	EXP 2 [2025-05-27 114839]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 114839]_64EBC173.wem		\Actor-Mixer Hierarchy\TimeLord\Gameplay\GameLowTime\EXP 2 [2025-05-27 114839]		8358
+	741862036	EXP 3 [2025-05-27 164025]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 164025]_CAC0DF36.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossEmote\EXP 3 [2025-05-27 164025]		69213
+	758046969	EXP 3 [2025-05-27 114035]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114035]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLocomotion\StoneWalking\EXP 3 [2025-05-27 114035]		3524
+	785018943	EXP 3 [2025-05-27 112204]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 112204]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDeath\EXP 3 [2025-05-27 112204]		13059
+	800390016	EXP 3 [2025-05-27 113554]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113554]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLocomotion\GrassWalking\EXP 3 [2025-05-27 113554]		4133
+	801840253	EXP 3 [2025-05-27 112015]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 112015]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAttackRanged\EXP 3 [2025-05-27 112015]		17625
+	806785125	EXP 2 [2025-05-27 114446]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 114446]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyDeath\EnemyDeath\EXP 2 [2025-05-27 114446]		30015
+	835968526	EXP 3 [2025-05-27 113558]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113558]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLocomotion\GrassWalking\EXP 3 [2025-05-27 113558]		5822
+	844434873	Fight	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\Fight_56CEF360.wem		\Interactive Music Hierarchy\TimeLordMusic\Music\MusicBoss\MusicBoss\Fight		1249055
+	846320217	EXP [2025-05-27 114945]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114945]_FECF1B7F.wem		\Actor-Mixer Hierarchy\TimeLord\UI\ButtonHover\ButtonPress2\EXP [2025-05-27 114945]		6115
+	871678471	EXP [2025-05-27 114736]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114736]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerLowHealth\EXP [2025-05-27 114736]		7650
+	881734485	EXP [2025-05-27 114235]_03	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_25B461E6.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_03		7792
+	892510740	Audio [2025-05-27 162249]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\Audio [2025-05-27 162249]_1CF8200F.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossProjectileMovement\Audio [2025-05-27 162249]		216258
+	896424835	EXP 3 [2025-05-27 164025]_02	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 164025]_1DC5C2F4.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossEmote\EXP 3 [2025-05-27 164025]_02		66980
+	898148186	EXP 2 [2025-05-27 113807]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113807]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLanding\WoodLand\WoodLand_02\EXP 2 [2025-05-27 113807]		3538
+	924352490	EXP [2025-05-27 112242]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 112242]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerAbilityFreeze\EXP [2025-05-27 112242]		55226
+	944340222	EXP 2 [2025-05-27 113805]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113805]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLanding\WoodLand\WoodLand_01\EXP 2 [2025-05-27 113805]		3037
+	944765298	EXP [2025-05-27 114912]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114912]_56CEF360.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossLocomotion\EXP [2025-05-27 114912]		102698
+	953390689	EXP [2025-05-27 114203]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114203]_F81E1078.wem		\Actor-Mixer Hierarchy\TimeLord\Player\PlayerDash\EXP [2025-05-27 114203]		5967
+	968883936	EXP [2025-05-27 114644]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114644]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Gameplay\GameShift\EXP [2025-05-27 114644]		39955
+	979250629	EXP [2025-05-27 114552]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114552]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Interactables\Checkpoint\EXP [2025-05-27 114552]		63318
+	984498376	EXP 2 [2025-05-27 113809]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113809]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLanding\WoodLand\WoodLand_02\EXP 2 [2025-05-27 113809]		3670
+	1006502442	EXP [2025-05-27 122138]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 122138]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\CompanionAttackMelee\EXP [2025-05-27 122138]		8908
+	1008296471	EXP [2025-05-27 114235]_02	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114235]_746713F5.wem		\Actor-Mixer Hierarchy\TimeLord\Enemies\EnemyWalking\EXP [2025-05-27 114235]_02		5594
+	1015028277	EXP 3 [2025-05-27 113552]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 113552]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerJump\GrassJump\GrassJump\EXP 3 [2025-05-27 113552]		4693
+	1028151105	EXP 2 [2025-05-27 113804]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 2 [2025-05-27 113804]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionJump\WoodJump\WoodJump_01\EXP 2 [2025-05-27 113804]		3263
+	1028548121	EXP [2025-05-27 114945]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 114945]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\UI\ButtonPress2\EXP [2025-05-27 114945]		6572
+	1044731119	EXP 3 [2025-05-27 164025]_03	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 164025]_3B96AD4A.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossEmote\EXP 3 [2025-05-27 164025]_03		60741
+	1061448631	EXP [2025-05-27 163855]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 163855]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Boss\BossDamaged\EXP [2025-05-27 163855]		6878
+	1062465766	EXP [2025-05-27 113813]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP [2025-05-27 113813]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Companion\Movements\CompanionLocomotion\WoodWalking\EXP [2025-05-27 113813]		4064
+	1070123078	EXP 3 [2025-05-27 114045]	Y:\Documents\GitHub\TimeLord\TimeLord_WwiseProject\.cache\Windows\SFX\EXP 3 [2025-05-27 114045]_8E324C96.wem		\Actor-Mixer Hierarchy\TimeLord\Player\Movements\PlayerLocomotion\StoneWalking\EXP 3 [2025-05-27 114045]		3818
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{56F5AFC3-54BF-4A9A-8D39-DCA759285A0D}" SchemaVersion="119">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{56F5AFC3-54BF-4A9A-8D39-DCA759285A0D}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="MasterLIM" ID="{DFC5223E-31C4-41D1-8E2F-E08AEF0DC009}" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+					<PropertyList>
+						<Property Name="OutputGain" Type="Real32" Value="3"/>
+						<Property Name="Threshold" Type="Real32" Value="-10.1"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="METERSFX" ID="{40941C39-81BA-439B-A8C4-D9619014E668}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="Max" Type="Real32" Value="-47.8"/>
+						<Property Name="Min" Type="Real32" Value="-96.3"/>
+					</PropertyList>
+					<PluginData>
+	<GameParameter Name="DuckRTPC" ID="{A9FCC70F-D1D1-4B08-AFCB-91771350ED4F}"/>
+</PluginData>
+				</Effect>
+				<Effect Name="BossDIST" ID="{4E6E66C6-EE00-424F-A217-212EA08C08B8}" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+					<PropertyList>
+						<Property Name="DistortionDrive" Type="Real32" Value="11"/>
+						<Property Name="DistortionType" Type="int32" Value="1"/>
+						<Property Name="OutputLevel" Type="Real32" Value="-2.5"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

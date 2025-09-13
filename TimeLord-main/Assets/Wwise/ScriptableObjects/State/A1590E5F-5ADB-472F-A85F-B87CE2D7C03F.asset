@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbd15701f6d534836a6d991eaa74a36a, type: 3}
+  m_Name: A1590E5F-5ADB-472F-A85F-B87CE2D7C03F
+  m_EditorClassIdentifier: 
+  objectName: Menu
+  id: 2607556080
+  guid: A1590E5F-5ADB-472F-A85F-B87CE2D7C03F
+  WwiseStateGroupReference: {fileID: 11400000, guid: 2f5adcd33ade84ae68d4dcda85c64969, type: 2}

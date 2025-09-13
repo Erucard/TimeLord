@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{9EC19246-5F3C-4169-90C4-5141CEC96F62}" SchemaVersion="119">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{9EC19246-5F3C-4169-90C4-5141CEC96F62}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Mix" ID="{6E927967-C961-40D4-ACC5-FCC8B45C63B6}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="GameStart" ID="{280231F3-E27D-4C63-A05C-82E29824BF09}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerBlock" ID="{E738485C-959D-4EAB-B519-B2D7943F3874}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerAbilityFreeze" ID="{AA4AEF7C-1F88-4E13-93DC-F040EF5844CF}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="CompanionJump" ID="{68E920E3-7148-41A1-B135-F8A04F87414F}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerInit" ID="{D1F08C22-2B73-440E-8298-925F8329506F}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerLocomotion" ID="{698AB426-D877-4824-9199-07F9E3DFB889}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerAttackRanged" ID="{7C3A93F2-D9D0-400B-84BD-A5C21C199853}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="CompanionAttack" ID="{F55CEA19-FBF0-4443-80E6-42DA1F92E332}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="CompanionLand" ID="{FF88AE9D-5D67-4236-867B-D0A1A8D70B82}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="EnemyAttack" ID="{F8E871AD-F496-44DA-8C24-AB172C7449F6}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerAttackMelee" ID="{BAADBB50-BC10-441D-AAD2-616D3110EF77}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="GameStop" ID="{2F50E19F-01C0-47D1-AD95-658BFC0FBCDD}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerAbilityFreeze" ID="{AA4AEF7C-1F88-4E13-93DC-F040EF5844CF}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerTimeUnfreeze" ID="{8CEFEC2B-10D9-42AA-8E3A-C6481CFBF545}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="EnemyDamaged" ID="{465E2BBA-06CF-4CC4-8E76-97A8A5880C18}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="PlayerDamaged" ID="{ADC2A8A0-A9DF-4D9C-B686-8069210E0D51}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="GameShift" ID="{38F38C08-E332-43C0-A517-FD6314B88761}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="CompanionDeath" ID="{12A7E375-C9AA-4BCF-8CCF-86B5DACC4FF1}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Checkpoint" ID="{86F25D12-ACE7-4A25-98A5-DC4CA872393C}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="EnemyDeath" ID="{1648056A-39DA-4A20-AC0D-559DCE971EC7}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="4"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="PlayerHealth" ID="{7AD8BCD8-A398-4220-9886-AE6C97B51161}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="BossSpeed" ID="{E3801628-FE4B-4232-ACD7-DD9F49438967}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="DuckRTPC" ID="{A9FCC70F-D1D1-4B08-AFCB-91771350ED4F}"/>
+							<Value>-100</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="TimeFrozen" ID="{DABAFBBE-F4E1-4C7C-9309-20379959C51C}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Grass" ID="{F681DCC2-E4B2-4650-8EA1-8778657F8A24}"/>
+						<CurrentSwitchRef Name="Boss" ID="{95570A47-8C01-4044-9975-10861FD2E0C4}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+				<SoundcasterSession Name="Menu" ID="{93D146F6-F8A5-47BA-88E3-B21938B69C1B}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="MenuStart" ID="{657E2F2C-AD11-43A9-A14D-9A99F5E496DD}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ButtonHover" ID="{54DD18C9-2974-4FAB-B266-DBB8503047CD}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ButtonPress1" ID="{385C3836-8015-42D2-BAA4-48660474A01A}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ButtonPress2" ID="{994F770C-3FFC-4697-B7C1-1949B3780434}" WorkUnitID="{6088A32F-E152-435B-9E83-23A9EC009491}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

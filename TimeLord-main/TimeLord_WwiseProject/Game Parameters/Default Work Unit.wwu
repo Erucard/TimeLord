@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{3290ADF2-CB3A-4EE6-9EA8-97FACBB7EB4F}" SchemaVersion="119">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{3290ADF2-CB3A-4EE6-9EA8-97FACBB7EB4F}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="PlayerHealth" ID="{7AD8BCD8-A398-4220-9886-AE6C97B51161}"/>
+				<GameParameter Name="BossHealth" ID="{EA9EC956-DA02-4301-986C-F78205A48321}"/>
+				<GameParameter Name="MasterTime" ID="{6BB813DC-71E4-48F1-849F-69CEC7972A49}"/>
+				<GameParameter Name="LevelProgress" ID="{93632387-007D-4C71-84DC-08BA5C337B2A}"/>
+				<GameParameter Name="DuckRTPC" ID="{A9FCC70F-D1D1-4B08-AFCB-91771350ED4F}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="-100"/>
+						<Property Name="Max" Type="Real64" Value="0"/>
+						<Property Name="Min" Type="Real64" Value="-100"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="BossSpeed" ID="{E3801628-FE4B-4232-ACD7-DD9F49438967}"/>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

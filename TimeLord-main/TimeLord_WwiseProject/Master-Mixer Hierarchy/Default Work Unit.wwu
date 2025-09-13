@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C9B87732-2FFF-4B98-B89B-C8BC9B0B254F}" SchemaVersion="119">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{C9B87732-2FFF-4B98-B89B-C8BC9B0B254F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{D454823D-2128-450D-98BF-85F2018AF068}" WorkUnitID="{E2C37E0E-09D9-4283-8E34-385C744FCCB6}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="MusicAmbienceBus" ID="{6047F41A-5930-4DFB-8852-20C5C62F657F}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Bus Name="AmbienceBus" ID="{B7A1194A-FA86-46DB-A264-1CC6A0E26654}"/>
+								<Bus Name="MusicBus" ID="{BA6C6289-58A7-4F5F-9B9D-50D28B5504BB}">
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="GameState" ID="{F5086CED-77B8-415F-A912-17D7464688BF}"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Menu" ID="{A1590E5F-5ADB-472F-A85F-B87CE2D7C03F}"/>
+												<CustomState Name="" ID="{219F6CF9-11E3-41C5-8F5D-45967C4EA792}" ShortID="444862370">
+													<PropertyList>
+														<Property Name="BusVolume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Game" ID="{370A7BDD-8B00-4EF9-892A-F8FD5EAC7603}"/>
+												<CustomState Name="" ID="{12853315-7448-4B9D-BA6C-9032B8B126F4}" ShortID="1065468990"/>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+								</Bus>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="TimeFreeze" ID="{413BDC1F-D148-47F5-AE31-007856435BF4}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="TimeNormal" ID="{AD8DBDCD-E8C3-478C-9576-EE5F9EBB04AF}"/>
+										<CustomState Name="" ID="{B7FC5D5C-D1C3-4D11-A910-36781830F217}" ShortID="648333586"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="TimeFrozen" ID="{DABAFBBE-F4E1-4C7C-9309-20379959C51C}"/>
+										<CustomState Name="" ID="{A5A1088A-FF7D-4C87-8F4A-72D63FEDD834}" ShortID="529194413">
+											<PropertyList>
+												<Property Name="BusVolume" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{54E93077-388B-48B5-AF96-4808F20DFBC9}" ShortID="529158816">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="DuckRTPC" ID="{A9FCC70F-D1D1-4B08-AFCB-91771350ED4F}" WorkUnitID="{3290ADF2-CB3A-4EE6-9EA8-97FACBB7EB4F}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{6C4D4F0C-E694-4517-AD86-9F26C69F962E}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>-100</XPos>
+																		<YPos>-0.172</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>-53.60825</XPos>
+																		<YPos>-1.77882</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+						<Bus Name="SFXBus" ID="{2B14DB47-D4DD-431B-AB47-F80C5C7A681E}">
+							<ChildrenList>
+								<Bus Name="PlayerBus" ID="{CA87A693-B2F2-45F3-89D1-DE7B7067D228}"/>
+								<Bus Name="BossBus" ID="{0167E28E-0571-4FB1-972B-7451696889F9}"/>
+								<Bus Name="EnemyBus" ID="{E24E98AB-758A-4E73-ACAB-4965A92EFDDB}"/>
+								<Bus Name="MiscBus" ID="{E7A162EB-C2D4-43E8-AE2B-6E5AEE68B1F2}"/>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{9C8E558E-FC22-4309-AE5F-293BA8B3208B}" ShortID="870412480">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+														<ObjectRef Name="METERSFX" ID="{40941C39-81BA-439B-A8C4-D9619014E668}" WorkUnitID="{56F5AFC3-54BF-4A9A-8D39-DCA759285A0D}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{69AEAB93-C91E-4DF9-8A41-494E34664AA2}" ShortID="432423542">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="MasterLIM" ID="{DFC5223E-31C4-41D1-8E2F-E08AEF0DC009}" WorkUnitID="{56F5AFC3-54BF-4A9A-8D39-DCA759285A0D}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

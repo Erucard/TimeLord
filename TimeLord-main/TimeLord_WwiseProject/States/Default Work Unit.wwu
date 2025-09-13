@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1BC173B5-E619-4866-8A8E-20116B24F07B}" SchemaVersion="119">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{1BC173B5-E619-4866-8A8E-20116B24F07B}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="TimeFreeze" ID="{413BDC1F-D148-47F5-AE31-007856435BF4}">
+					<ChildrenList>
+						<State Name="None" ID="{87B4BB10-86B2-4489-A0A1-448BA9005EDE}"/>
+						<State Name="TimeNormal" ID="{AD8DBDCD-E8C3-478C-9576-EE5F9EBB04AF}"/>
+						<State Name="TimeFrozen" ID="{DABAFBBE-F4E1-4C7C-9309-20379959C51C}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="GameState" ID="{F5086CED-77B8-415F-A912-17D7464688BF}">
+					<ChildrenList>
+						<State Name="None" ID="{ACBDB6FA-AC66-46EE-8190-0B3C5D879919}"/>
+						<State Name="Menu" ID="{A1590E5F-5ADB-472F-A85F-B87CE2D7C03F}"/>
+						<State Name="Game" ID="{370A7BDD-8B00-4EF9-892A-F8FD5EAC7603}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

@@ -1,0 +1,34 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	1537262887	TimeFreeze			\Default Work Unit\TimeFreeze	
+	4091656514	GameState			\Default Work Unit\GameState	
+
+State	ID	Name	State Group			Notes
+	748895195	None	TimeFreeze			
+	814666100	TimeFrozen	TimeFreeze			
+	4059012047	TimeNormal	TimeFreeze			
+	702482391	Game	GameState			
+	748895195	None	GameState			
+	2607556080	Menu	GameState			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	716936775	DuckRTPC			\Default Work Unit\DuckRTPC	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	612772313	AmbienceBus			\Default Work Unit\Master Audio Bus\MusicAmbienceBus\AmbienceBus	
+	661188923	EnemyBus			\Default Work Unit\Master Audio Bus\SFXBus\EnemyBus	
+	1320062728	MusicAmbienceBus			\Default Work Unit\Master Audio Bus\MusicAmbienceBus	
+	1378911144	BossBus			\Default Work Unit\Master Audio Bus\SFXBus\BossBus	
+	2886307548	MusicBus			\Default Work Unit\Master Audio Bus\MusicAmbienceBus\MusicBus	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	3803850708	SFXBus			\Default Work Unit\Master Audio Bus\SFXBus	
+	3966895392	PlayerBus			\Default Work Unit\Master Audio Bus\SFXBus\PlayerBus	
+	4265751065	MiscBus			\Default Work Unit\Master Audio Bus\SFXBus\MiscBus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	701271915	MasterLIM	Wwise Peak Limiter			
+	2187203033	METERSFX	Wwise Meter			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

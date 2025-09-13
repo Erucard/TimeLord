@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="TimeLord_WwiseProject" GUID="{225BAF17-32E4-4341-BE15-3E36867AAFB8}" Generator="2023.1.4.8496"/>
+	<CacheRoot>../../../../TimeLord_WwiseProject/.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Mac" GUID="{97F6B73F-4D27-4DE9-9110-079970E6A3C3}" BasePlatform="Mac" BasePlatformGUID="{9C6217D5-DD11-4795-87C1-6CE02853C540}" Path="../../../../TimeLord_WwiseProject/GeneratedSoundBanks/Mac"/>
+		<Platform Name="Windows" GUID="{E304890C-E035-4133-AC81-26141516AB6D}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="../../../../TimeLord_WwiseProject/GeneratedSoundBanks/Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{4F06E70F-0F93-4377-A0D1-38F453B4159E}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{3D848E57-94A1-C446-F6D1-5B329C23421E}</FileHash>
+</ProjectInfo>

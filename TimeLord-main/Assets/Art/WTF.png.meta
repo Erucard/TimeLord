@@ -1,0 +1,4964 @@
+fileFormatVersion: 2
+guid: d3b80d7236de94d76adc5e5c0d2a9165
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1406097536153772858
+    second: WTF_0
+  - first:
+      213: -2421571346301487595
+    second: WTF_1
+  - first:
+      213: 2729871418547346837
+    second: WTF_2
+  - first:
+      213: -3387809192375458895
+    second: WTF_3
+  - first:
+      213: 4159092090244762481
+    second: WTF_4
+  - first:
+      213: 2153129508180703621
+    second: WTF_5
+  - first:
+      213: 1008664239800456925
+    second: WTF_6
+  - first:
+      213: -3524713853228279079
+    second: WTF_7
+  - first:
+      213: -7810136368525584405
+    second: WTF_8
+  - first:
+      213: -6554060209418553827
+    second: WTF_9
+  - first:
+      213: 1191660500591414615
+    second: WTF_10
+  - first:
+      213: -3597328507629097466
+    second: WTF_11
+  - first:
+      213: -3784318018878981017
+    second: WTF_12
+  - first:
+      213: 2378270092953295959
+    second: WTF_13
+  - first:
+      213: -8984576756895513221
+    second: WTF_14
+  - first:
+      213: 7288942975479001518
+    second: WTF_15
+  - first:
+      213: 1291522011607767620
+    second: WTF_16
+  - first:
+      213: 1053109781056557641
+    second: WTF_17
+  - first:
+      213: -4702320416043702315
+    second: WTF_18
+  - first:
+      213: 3832697495596546363
+    second: WTF_19
+  - first:
+      213: 6391190200781067803
+    second: WTF_20
+  - first:
+      213: 4622663255704980707
+    second: WTF_21
+  - first:
+      213: 870651623413893620
+    second: WTF_22
+  - first:
+      213: -4038788998805822831
+    second: WTF_23
+  - first:
+      213: -1074831499475560411
+    second: WTF_24
+  - first:
+      213: 2770193228830234574
+    second: WTF_25
+  - first:
+      213: -2566737542089758690
+    second: WTF_26
+  - first:
+      213: -5172024839526483419
+    second: WTF_27
+  - first:
+      213: -7967964917742853283
+    second: WTF_28
+  - first:
+      213: -7598223478973684692
+    second: WTF_29
+  - first:
+      213: -1997518133374290886
+    second: WTF_30
+  - first:
+      213: -1427508488775803562
+    second: WTF_31
+  - first:
+      213: 3710528194813303977
+    second: WTF_32
+  - first:
+      213: 2330774241070161019
+    second: WTF_33
+  - first:
+      213: -403359188666416053
+    second: WTF_34
+  - first:
+      213: 811524198699609402
+    second: WTF_35
+  - first:
+      213: 6731980092304109308
+    second: WTF_36
+  - first:
+      213: 6643315757394582336
+    second: WTF_37
+  - first:
+      213: 4664025969006698498
+    second: WTF_38
+  - first:
+      213: -2592220954579715098
+    second: WTF_39
+  - first:
+      213: 1448577301869184297
+    second: WTF_40
+  - first:
+      213: -8569797099067099603
+    second: WTF_41
+  - first:
+      213: 121211129776191142
+    second: WTF_42
+  - first:
+      213: 8820144840141479777
+    second: WTF_43
+  - first:
+      213: -8239697305281764077
+    second: WTF_44
+  - first:
+      213: 2752297922246440153
+    second: WTF_45
+  - first:
+      213: -2607342456056754292
+    second: WTF_46
+  - first:
+      213: 8974240531412578283
+    second: WTF_47
+  - first:
+      213: 4461151861537072558
+    second: WTF_48
+  - first:
+      213: -8773810617311003897
+    second: WTF_49
+  - first:
+      213: 9024303262911241796
+    second: WTF_50
+  - first:
+      213: -6419700062089150911
+    second: WTF_51
+  - first:
+      213: 913947543838798352
+    second: WTF_52
+  - first:
+      213: 4964929275359203002
+    second: WTF_53
+  - first:
+      213: -6646979980681952535
+    second: WTF_54
+  - first:
+      213: -8255437995163757947
+    second: WTF_55
+  - first:
+      213: 6573749516882597197
+    second: WTF_56
+  - first:
+      213: 697457432289582202
+    second: WTF_57
+  - first:
+      213: 6212701392439744306
+    second: WTF_58
+  - first:
+      213: 6756950871243958796
+    second: WTF_59
+  - first:
+      213: -6076952354243342935
+    second: WTF_60
+  - first:
+      213: 2082747644298879087
+    second: WTF_61
+  - first:
+      213: 4555818174284145536
+    second: WTF_62
+  - first:
+      213: -1470657528294679698
+    second: WTF_63
+  - first:
+      213: -6090502755475616539
+    second: WTF_64
+  - first:
+      213: -7475359980121849706
+    second: WTF_65
+  - first:
+      213: 2537722121231336130
+    second: WTF_66
+  - first:
+      213: -1987819265261353423
+    second: WTF_67
+  - first:
+      213: 5999032267390269151
+    second: WTF_68
+  - first:
+      213: 5178867044814267868
+    second: WTF_69
+  - first:
+      213: -5981719768415913944
+    second: WTF_70
+  - first:
+      213: -8600109624018970058
+    second: WTF_71
+  - first:
+      213: 8974671904167369854
+    second: WTF_72
+  - first:
+      213: 7598016061045764101
+    second: WTF_73
+  - first:
+      213: 4762466608629656016
+    second: WTF_74
+  - first:
+      213: 8777593014984468790
+    second: WTF_75
+  - first:
+      213: -9040489935551475857
+    second: WTF_76
+  - first:
+      213: 3090263067651147616
+    second: WTF_77
+  - first:
+      213: 1930828695096673431
+    second: WTF_78
+  - first:
+      213: -3627267332108782000
+    second: WTF_79
+  - first:
+      213: -2511408863671981152
+    second: WTF_80
+  - first:
+      213: -6160694418424614220
+    second: WTF_81
+  - first:
+      213: 4766710994993957776
+    second: WTF_82
+  - first:
+      213: 5489788422398361917
+    second: WTF_83
+  - first:
+      213: 8015766666904650772
+    second: WTF_84
+  - first:
+      213: -792178383995907555
+    second: WTF_85
+  - first:
+      213: -7607956203244060111
+    second: WTF_86
+  - first:
+      213: 3538032670835953827
+    second: WTF_87
+  - first:
+      213: -3686390510654989832
+    second: WTF_88
+  - first:
+      213: 8598867163364617624
+    second: WTF_89
+  - first:
+      213: 9197976448428910444
+    second: WTF_90
+  - first:
+      213: -8119466791383113386
+    second: WTF_91
+  - first:
+      213: 7572857202922527401
+    second: WTF_92
+  - first:
+      213: 2007878343626413471
+    second: WTF_93
+  - first:
+      213: 225141096266299658
+    second: WTF_94
+  - first:
+      213: 5280424700101830366
+    second: WTF_95
+  - first:
+      213: 3748767222723594672
+    second: WTF_96
+  - first:
+      213: 9117678222177582066
+    second: WTF_97
+  - first:
+      213: 6792533347228120309
+    second: WTF_98
+  - first:
+      213: -6392073108681363109
+    second: WTF_99
+  - first:
+      213: 4809815331571907441
+    second: WTF_100
+  - first:
+      213: 5980466283601865549
+    second: WTF_101
+  - first:
+      213: 6922093817155792060
+    second: WTF_102
+  - first:
+      213: -3689134064325323889
+    second: WTF_103
+  - first:
+      213: 8600086109735155370
+    second: WTF_104
+  - first:
+      213: 5279792997893409775
+    second: WTF_105
+  - first:
+      213: -839789523231511033
+    second: WTF_106
+  - first:
+      213: 8619015786568892106
+    second: WTF_107
+  - first:
+      213: -5658822825212902050
+    second: WTF_108
+  - first:
+      213: -7156391890953950665
+    second: WTF_109
+  - first:
+      213: 3383419498512761455
+    second: WTF_110
+  - first:
+      213: -7916633454606741288
+    second: WTF_111
+  - first:
+      213: 4442190627104322843
+    second: WTF_112
+  - first:
+      213: -7203269049603082761
+    second: WTF_113
+  - first:
+      213: -6141823292478445281
+    second: WTF_114
+  - first:
+      213: 2647181835177449892
+    second: WTF_115
+  - first:
+      213: 2284160964830568004
+    second: WTF_116
+  - first:
+      213: 4800576939806278073
+    second: WTF_117
+  - first:
+      213: -397477922699569442
+    second: WTF_118
+  - first:
+      213: 3809651250283256053
+    second: WTF_119
+  - first:
+      213: 5669907073129374756
+    second: WTF_120
+  - first:
+      213: -8219046603266477156
+    second: WTF_121
+  - first:
+      213: -143724789945772727
+    second: WTF_122
+  - first:
+      213: -5950950408043510113
+    second: WTF_123
+  - first:
+      213: 715965434170355471
+    second: WTF_124
+  - first:
+      213: 5719983517843758464
+    second: WTF_125
+  - first:
+      213: 7528837833800115437
+    second: WTF_126
+  - first:
+      213: -5893482462788363840
+    second: WTF_127
+  - first:
+      213: -1563336534403485921
+    second: WTF_128
+  - first:
+      213: -5815518298662809497
+    second: WTF_129
+  - first:
+      213: 59106448345215735
+    second: WTF_130
+  - first:
+      213: -8505908667363194644
+    second: WTF_131
+  - first:
+      213: 5845943768719345430
+    second: WTF_132
+  - first:
+      213: -6523303757108406164
+    second: WTF_133
+  - first:
+      213: 8850561553712491357
+    second: WTF_134
+  - first:
+      213: -8050568100411219422
+    second: WTF_135
+  - first:
+      213: 4188744560819531821
+    second: WTF_136
+  - first:
+      213: 5710531459907450408
+    second: WTF_137
+  - first:
+      213: 8568620600451977435
+    second: WTF_138
+  - first:
+      213: 424665580892837965
+    second: WTF_139
+  - first:
+      213: 5077861491349519230
+    second: WTF_140
+  - first:
+      213: -5502680439121580179
+    second: WTF_141
+  - first:
+      213: -400505139919515397
+    second: WTF_142
+  - first:
+      213: -1279290682238993157
+    second: WTF_143
+  - first:
+      213: -5225946071319252961
+    second: WTF_144
+  - first:
+      213: 679211009593189614
+    second: WTF_145
+  - first:
+      213: 4740596895463230396
+    second: WTF_146
+  - first:
+      213: 3983306295523934990
+    second: WTF_147
+  - first:
+      213: -7058191198423121697
+    second: WTF_148
+  - first:
+      213: 5742886824509868992
+    second: WTF_149
+  - first:
+      213: -2150912426310333925
+    second: WTF_150
+  - first:
+      213: -4234849235486455915
+    second: WTF_151
+  - first:
+      213: 5721969109302402573
+    second: WTF_152
+  - first:
+      213: -6116706879766679537
+    second: WTF_153
+  - first:
+      213: 7698226698439917122
+    second: WTF_154
+  - first:
+      213: -6718212806917568754
+    second: WTF_155
+  - first:
+      213: 7468151271184450122
+    second: WTF_156
+  - first:
+      213: -4760746805755820233
+    second: WTF_157
+  - first:
+      213: -4038248985549481326
+    second: WTF_158
+  - first:
+      213: 2476932298566005061
+    second: WTF_159
+  - first:
+      213: 2532020937613434334
+    second: WTF_160
+  - first:
+      213: -6882092556918826596
+    second: WTF_161
+  - first:
+      213: -8369874422536402258
+    second: WTF_162
+  - first:
+      213: 6004368302501401186
+    second: WTF_163
+  - first:
+      213: -6789068016243372127
+    second: WTF_164
+  - first:
+      213: 7365020498981520244
+    second: WTF_165
+  - first:
+      213: 1481600013402877203
+    second: WTF_166
+  - first:
+      213: -2073029619796889635
+    second: WTF_167
+  - first:
+      213: -4837199341277977866
+    second: WTF_168
+  - first:
+      213: -1491693622165759478
+    second: WTF_169
+  - first:
+      213: -5780719937911171386
+    second: WTF_170
+  - first:
+      213: 5522009935734165195
+    second: WTF_171
+  - first:
+      213: -5236973547444094016
+    second: WTF_172
+  - first:
+      213: -605006328721859691
+    second: WTF_173
+  - first:
+      213: 6361058255761398976
+    second: WTF_174
+  - first:
+      213: 2762991676257749121
+    second: WTF_175
+  - first:
+      213: -4002614286113799569
+    second: WTF_176
+  - first:
+      213: 1267630810458789526
+    second: WTF_177
+  - first:
+      213: 1125602867581627724
+    second: WTF_178
+  - first:
+      213: -2211519904779345628
+    second: WTF_179
+  - first:
+      213: -3363772348280620572
+    second: WTF_180
+  - first:
+      213: 7859243520391031442
+    second: WTF_181
+  - first:
+      213: -7713177085903038495
+    second: WTF_182
+  - first:
+      213: -7202132263453296692
+    second: WTF_183
+  - first:
+      213: 3654939209056656076
+    second: WTF_184
+  - first:
+      213: 976611392091908737
+    second: WTF_185
+  - first:
+      213: -362349518436677885
+    second: WTF_186
+  - first:
+      213: -4804097905994999266
+    second: WTF_187
+  - first:
+      213: -8513352998936769227
+    second: WTF_188
+  - first:
+      213: 6057779110114923996
+    second: WTF_189
+  - first:
+      213: -2995045612884961986
+    second: WTF_190
+  - first:
+      213: 4418150803927069078
+    second: WTF_191
+  - first:
+      213: 1817223892928202423
+    second: WTF_192
+  - first:
+      213: -4883014842837580993
+    second: WTF_193
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WTF_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc900e9db98c7ce0800000000000000
+      internalID: -1406097536153772858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5167f69c0b9d46ed0800000000000000
+      internalID: -2421571346301487595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d9109779372e520800000000000000
+      internalID: 2729871418547346837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b368a92d751cf0d0800000000000000
+      internalID: -3387809192375458895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_4
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b0d23683018b930800000000000000
+      internalID: 4159092090244762481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_5
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589b58241e371ed10800000000000000
+      internalID: 2153129508180703621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_6
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd612fe28ce7ffd00800000000000000
+      internalID: 1008664239800456925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_7
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da1e6bdc63b51fc0800000000000000
+      internalID: -3524713853228279079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_8
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be75caa4a52dc9390800000000000000
+      internalID: -7810136368525584405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_9
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16b515e6fc4b05a0800000000000000
+      internalID: -6554060209418553827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_10
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8d9e59e0a98010800000000000000
+      internalID: 1191660500591414615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ea16228c8b31ec0800000000000000
+      internalID: -3597328507629097466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_12
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cbb9fdfc66b7bc0800000000000000
+      internalID: -3784318018878981017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_13
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c9a668c00510120800000000000000
+      internalID: 2378270092953295959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_14
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75030cba0f505380800000000000000
+      internalID: -8984576756895513221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_15
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea131898407872560800000000000000
+      internalID: 7288942975479001518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_16
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a9a714d686ce110800000000000000
+      internalID: 1291522011607767620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_17
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9429d5924c56d9e00800000000000000
+      internalID: 1053109781056557641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_18
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7e5adde700ebeb0800000000000000
+      internalID: -4702320416043702315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_19
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39bf84d01a703530800000000000000
+      internalID: 3832697495596546363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_20
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16538920a112b850800000000000000
+      internalID: 6391190200781067803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_21
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eccb883dbff62040800000000000000
+      internalID: 4622663255704980707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_22
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1021
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9c3b0e90d251c00800000000000000
+      internalID: 870651623413893620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_23
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1926c63ddc653f7c0800000000000000
+      internalID: -4038788998805822831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_24
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528db58227e6511f0800000000000000
+      internalID: -1074831499475560411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_25
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec75e938014b17620800000000000000
+      internalID: 2770193228830234574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18a41cfdcd116cd0800000000000000
+      internalID: -2566737542089758690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_27
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52af68e9fc64938b0800000000000000
+      internalID: -5172024839526483419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_28
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53a9279f1a1c6190800000000000000
+      internalID: -7967964917742853283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_29
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24adb3c000bd8690800000000000000
+      internalID: -7598223478973684692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_30
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34f2db47d36744e0800000000000000
+      internalID: -1997518133374290886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_31
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dd9acb798703ce0800000000000000
+      internalID: -1427508488775803562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_32
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac1be4ebb17e7330800000000000000
+      internalID: 3710528194813303977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_33
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c1e92c2d2985020800000000000000
+      internalID: 2330774241070161019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_34
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4406aa74faf66af0800000000000000
+      internalID: -403359188666416053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_35
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3daf1685fc134b00800000000000000
+      internalID: 811524198699609402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_36
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfea9c4f93ccc6d50800000000000000
+      internalID: 6731980092304109308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_37
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b524acb7cc13c50800000000000000
+      internalID: 6643315757394582336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_38
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20067d168e2f9b040800000000000000
+      internalID: 4664025969006698498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_39
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebb3f6a6c4960cd0800000000000000
+      internalID: -2592220954579715098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_40
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9254b9391616a1410800000000000000
+      internalID: 1448577301869184297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_41
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26bee071f6f11980800000000000000
+      internalID: -8569797099067099603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_42
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6322d51e0aea100800000000000000
+      internalID: 121211129776191142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_43
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f90204003776a70800000000000000
+      internalID: 8820144840141479777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_44
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315efe5e4f6b6ad80800000000000000
+      internalID: -8239697305281764077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_45
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d47b83c060223620800000000000000
+      internalID: 2752297922246440153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_46
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f41fab9dbd0dbd0800000000000000
+      internalID: -2607342456056754292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_47
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef62cb3738ea8c70800000000000000
+      internalID: 8974240531412578283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_48
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 961
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea56dfb5bf139ed30800000000000000
+      internalID: 4461151861537072558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_49
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b70acaab92d3680800000000000000
+      internalID: -8773810617311003897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_50
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e193b3104cc3d70800000000000000
+      internalID: 9024303262911241796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_51
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e7f9a7ec4a8e6a0800000000000000
+      internalID: -6419700062089150911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_52
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0123ad5e27efeac00800000000000000
+      internalID: 913947543838798352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_53
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe09b0eed8f6e440800000000000000
+      internalID: 4964929275359203002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_54
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2c15ebcee21c3a0800000000000000
+      internalID: -6646979980681952535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_55
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5825001f1eace6d80800000000000000
+      internalID: -8255437995163757947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_56
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45de2c3b56aa3b50800000000000000
+      internalID: 6573749516882597197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_57
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c9391e6dddda900800000000000000
+      internalID: 697457432289582202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_58
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23712f70003f73650800000000000000
+      internalID: 6212701392439744306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_59
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a234d740385cd50800000000000000
+      internalID: 6756950871243958796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_60
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad0a58e7045aaba0800000000000000
+      internalID: -6076952354243342935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_61
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60673792f767ec10800000000000000
+      internalID: 2082747644298879087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_62
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083a973ed74893f30800000000000000
+      internalID: 4555818174284145536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_63
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bddb715cc279be0800000000000000
+      internalID: -1470657528294679698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_64
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec865443003a7ba0800000000000000
+      internalID: -6090502755475616539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_65
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6908aa844bf224890800000000000000
+      internalID: -7475359980121849706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_66
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 901
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c205a6e2dcc73320800000000000000
+      internalID: 2537722121231336130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_67
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1364b6009e8d964e0800000000000000
+      internalID: -1987819265261353423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_68
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd637ed1018d04350800000000000000
+      internalID: 5999032267390269151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_69
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5a12173280fd740800000000000000
+      internalID: 5178867044814267868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_70
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82833a92099acfca0800000000000000
+      internalID: -5981719768415913944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_71
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a5eeebcd546a880800000000000000
+      internalID: -8600109624018970058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_72
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c13970c807c8c70800000000000000
+      internalID: 8974671904167369854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_73
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500785cf953917960800000000000000
+      internalID: 7598016061045764101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_74
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9a70ed52ea71240800000000000000
+      internalID: 4762466608629656016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_75
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6396919675640d970800000000000000
+      internalID: 8777593014984468790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_76
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fc5fb5d4ab98280800000000000000
+      internalID: -9040489935551475857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_77
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0670bd913e1d2ea20800000000000000
+      internalID: 3090263067651147616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_78
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7944e5dd77eabca10800000000000000
+      internalID: 1930828695096673431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_79
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056f64c549b59adc0800000000000000
+      internalID: -3627267332108782000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_80
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab601bc1fea52dd0800000000000000
+      internalID: -2511408863671981152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_81
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2b1143111d08aa0800000000000000
+      internalID: -6160694418424614220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_82
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b40931562c62240800000000000000
+      internalID: 4766710994993957776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_83
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d314b19eb75af2c40800000000000000
+      internalID: 5489788422398361917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_84
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414c44f6059bd3f60800000000000000
+      internalID: 8015766666904650772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_85
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125e27f4fd9105f0800000000000000
+      internalID: -792178383995907555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_86
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13288ee442c1b6690800000000000000
+      internalID: -7607956203244060111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_87
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a057e408fd991130800000000000000
+      internalID: 3538032670835953827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_88
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9d905ac5f47dcc0800000000000000
+      internalID: -3686390510654989832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_89
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d6e175020555770800000000000000
+      internalID: 8598867163364617624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_90
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67a30dc8d6c5af70800000000000000
+      internalID: 9197976448428910444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_91
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6516706d8fbd15f80800000000000000
+      internalID: -8119466791383113386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_92
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 841
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa94fad081381960800000000000000
+      internalID: 7572857202922527401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_93
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f955d0027ba6ddb10800000000000000
+      internalID: 2007878343626413471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_94
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a097b4b52acdf1300800000000000000
+      internalID: 225141096266299658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_95
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6a4c0b946d74940800000000000000
+      internalID: 5280424700101830366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_96
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b941106deb460430800000000000000
+      internalID: 3748767222723594672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_97
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbb5391900888e70800000000000000
+      internalID: 9117678222177582066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_98
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4f686471de34e50800000000000000
+      internalID: 6792533347228120309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_99
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5178b2df5bca47a0800000000000000
+      internalID: -6392073108681363109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_100
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b32918f85efb240800000000000000
+      internalID: 4809815331571907441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_101
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b2a492662eef250800000000000000
+      internalID: 5980466283601865549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_102
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcaf71e6a7301060800000000000000
+      internalID: 6922093817155792060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_103
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8398174d109dccc0800000000000000
+      internalID: -3689134064325323889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_104
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6f88860c4a95770800000000000000
+      internalID: 8600086109735155370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_105
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb080f02c7954940800000000000000
+      internalID: 5279792997893409775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_106
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ee0b5c0e77854f0800000000000000
+      internalID: -839789523231511033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_107
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace3cef3135ec9770800000000000000
+      internalID: 8619015786568892106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_108
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5500584f92d771b0800000000000000
+      internalID: -5658822825212902050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_109
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a243acd736fac90800000000000000
+      internalID: -7156391890953950665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_110
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62cbf69b1254fe20800000000000000
+      internalID: 3383419498512761455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_111
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0113131d7722290800000000000000
+      internalID: -7916633454606741288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_112
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b157f11f6d4d5ad30800000000000000
+      internalID: 4442190627104322843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_113
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 781
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5b7d4c6f8d80c90800000000000000
+      internalID: -7203269049603082761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_114
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f192a9a914cd3caa0800000000000000
+      internalID: -6141823292478445281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_115
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a95e9d8addacb420800000000000000
+      internalID: 2647181835177449892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_116
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e1a86ab48f2bf10800000000000000
+      internalID: 2284160964830568004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_117
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1c51eca431f9240800000000000000
+      internalID: 4800576939806278073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_118
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed69e6b6fefdb7af0800000000000000
+      internalID: -397477922699569442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_119
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f89143b0a99ed430800000000000000
+      internalID: 3809651250283256053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_120
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e95b417e8fae40800000000000000
+      internalID: 5669907073129374756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_121
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93bbe329a410fd80800000000000000
+      internalID: -8219046603266477156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_122
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9455dd5a013610ef0800000000000000
+      internalID: -143724789945772727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_123
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96c994222af96da0800000000000000
+      internalID: -5950950408043510113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_124
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fae2fd4ce9fe900800000000000000
+      internalID: 715965434170355471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_125
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d9a2624b6716f40800000000000000
+      internalID: 5719983517843758464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_126
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de46d2fce1ecb7860800000000000000
+      internalID: 7528837833800115437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_127
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c95183dce4263ea0800000000000000
+      internalID: -5893482462788363840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_128
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f6d7274b9ed4ae0800000000000000
+      internalID: -1563336534403485921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_129
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7605b675be02b4fa0800000000000000
+      internalID: -5815518298662809497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_130
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f23d89600df1d000800000000000000
+      internalID: 59106448345215735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_131
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce886ed1221f4f980800000000000000
+      internalID: -8505908667363194644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_132
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617cc6f62e6f02150800000000000000
+      internalID: 5845943768719345430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_133
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68159b7bc19875a0800000000000000
+      internalID: -6523303757108406164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_134
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b23cf37d283da70800000000000000
+      internalID: 8850561553712491357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_135
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222e5e667f2a64090800000000000000
+      internalID: -8050568100411219422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_136
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d207f723cf8612a30800000000000000
+      internalID: 4188744560819531821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_137
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826f97a6b12ef3f40800000000000000
+      internalID: 5710531459907450408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_138
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0d801a90bd9e670800000000000000
+      internalID: 8568620600451977435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_139
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48d3798817b4e500800000000000000
+      internalID: 424665580892837965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_140
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 721
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bf58a6f10387640800000000000000
+      internalID: 5077861491349519230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_141
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6feaa98b4d82a3b0800000000000000
+      internalID: -5502680439121580179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_142
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0116c72be117af0800000000000000
+      internalID: -400505139919515397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_143
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc7da807eb0f3ee0800000000000000
+      internalID: -1279290682238993157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_144
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10faa38cb5b977b0800000000000000
+      internalID: -5225946071319252961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_145
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4265a80da0d6900800000000000000
+      internalID: 679211009593189614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_146
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbc76972cbf9c140800000000000000
+      internalID: 4740596895463230396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_147
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e030848a8fb874730800000000000000
+      internalID: 3983306295523934990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_148
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0833d30844c0e90800000000000000
+      internalID: -7058191198423121697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_149
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb8e28c325d2bf40800000000000000
+      internalID: 5742886824509868992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_150
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a8cc65b8c6622e0800000000000000
+      internalID: -2150912426310333925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_151
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597ce79be0bca35c0800000000000000
+      internalID: -4234849235486455915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_152
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e5abfa694886f40800000000000000
+      internalID: 5721969109302402573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_153
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00b15420871d1ba0800000000000000
+      internalID: -6116706879766679537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_154
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e70f0356895da60800000000000000
+      internalID: 7698226698439917122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_155
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c236fb0d14c2a0800000000000000
+      internalID: -6718212806917568754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_156
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42c4df530434a760800000000000000
+      internalID: 7468151271184450122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_157
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7374951f00e6eedb0800000000000000
+      internalID: -4760746805755820233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_158
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29addb571f145f7c0800000000000000
+      internalID: -4038248985549481326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_159
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541f7bc5dc4df5220800000000000000
+      internalID: 2476932298566005061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_160
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edddc46a0ab832320800000000000000
+      internalID: 2532020937613434334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_161
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c995e794845ed70a0800000000000000
+      internalID: -6882092556918826596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_162
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa0716ee8b38db80800000000000000
+      internalID: -8369874422536402258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_163
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262163b982dc35350800000000000000
+      internalID: 6004368302501401186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_164
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af09d7fb9268c1a0800000000000000
+      internalID: -6789068016243372127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_165
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473834d4f1fc53660800000000000000
+      internalID: 7365020498981520244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_166
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31da712cc53bf8410800000000000000
+      internalID: 1481600013402877203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_167
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 661
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfa42f4b8e1b33e0800000000000000
+      internalID: -2073029619796889635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_168
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f26f53e3d0dedcb0800000000000000
+      internalID: -4837199341277977866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_169
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a1811dd807c4be0800000000000000
+      internalID: -1491693622165759478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_170
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c659c218d1c6cfa0800000000000000
+      internalID: -5780719937911171386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_171
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcecc9997ce12ac40800000000000000
+      internalID: 5522009935734165195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_172
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb3a762e488257b0800000000000000
+      internalID: -5236973547444094016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_173
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b9ba113f59a97f0800000000000000
+      internalID: -605006328721859691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_174
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc593208c4074850800000000000000
+      internalID: 6361058255761398976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_175
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18844b46a4e185620800000000000000
+      internalID: 2762991676257749121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_176
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f628847738bd378c0800000000000000
+      internalID: -4002614286113799569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_177
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6969cb38187879110800000000000000
+      internalID: 1267630810458789526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_178
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d2d5828d1fe9f00800000000000000
+      internalID: 1125602867581627724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_179
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421ebed1d5a1f41e0800000000000000
+      internalID: -2211519904779345628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_180
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9b37b0fda7151d0800000000000000
+      internalID: -3363772348280620572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_181
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aa23c7754a11d60800000000000000
+      internalID: 7859243520391031442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_182
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e711197e4a45f490800000000000000
+      internalID: -7713177085903038495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_183
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc77c7b6dd2ec0c90800000000000000
+      internalID: -7202132263453296692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_184
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca187f88d3f8b230800000000000000
+      internalID: 3654939209056656076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_185
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18aec3503ee9d8d00800000000000000
+      internalID: 976611392091908737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_186
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3074c05680da8faf0800000000000000
+      internalID: -362349518436677885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_187
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a58fe586a645db0800000000000000
+      internalID: -4804097905994999266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_188
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d0eda9d8e7ad980800000000000000
+      internalID: -8513352998936769227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_189
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd59e22510e811450800000000000000
+      internalID: 6057779110114923996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_190
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3556ed22e57f66d0800000000000000
+      internalID: -2995045612884961986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_191
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691fd207fbc605d30800000000000000
+      internalID: 4418150803927069078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_192
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b68657a083183910800000000000000
+      internalID: 1817223892928202423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WTF_193
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 601
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33c4bb2fdb0c3cb0800000000000000
+      internalID: -4883014842837580993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      WTF_0: -1406097536153772858
+      WTF_1: -2421571346301487595
+      WTF_10: 1191660500591414615
+      WTF_100: 4809815331571907441
+      WTF_101: 5980466283601865549
+      WTF_102: 6922093817155792060
+      WTF_103: -3689134064325323889
+      WTF_104: 8600086109735155370
+      WTF_105: 5279792997893409775
+      WTF_106: -839789523231511033
+      WTF_107: 8619015786568892106
+      WTF_108: -5658822825212902050
+      WTF_109: -7156391890953950665
+      WTF_11: -3597328507629097466
+      WTF_110: 3383419498512761455
+      WTF_111: -7916633454606741288
+      WTF_112: 4442190627104322843
+      WTF_113: -7203269049603082761
+      WTF_114: -6141823292478445281
+      WTF_115: 2647181835177449892
+      WTF_116: 2284160964830568004
+      WTF_117: 4800576939806278073
+      WTF_118: -397477922699569442
+      WTF_119: 3809651250283256053
+      WTF_12: -3784318018878981017
+      WTF_120: 5669907073129374756
+      WTF_121: -8219046603266477156
+      WTF_122: -143724789945772727
+      WTF_123: -5950950408043510113
+      WTF_124: 715965434170355471
+      WTF_125: 5719983517843758464
+      WTF_126: 7528837833800115437
+      WTF_127: -5893482462788363840
+      WTF_128: -1563336534403485921
+      WTF_129: -5815518298662809497
+      WTF_13: 2378270092953295959
+      WTF_130: 59106448345215735
+      WTF_131: -8505908667363194644
+      WTF_132: 5845943768719345430
+      WTF_133: -6523303757108406164
+      WTF_134: 8850561553712491357
+      WTF_135: -8050568100411219422
+      WTF_136: 4188744560819531821
+      WTF_137: 5710531459907450408
+      WTF_138: 8568620600451977435
+      WTF_139: 424665580892837965
+      WTF_14: -8984576756895513221
+      WTF_140: 5077861491349519230
+      WTF_141: -5502680439121580179
+      WTF_142: -400505139919515397
+      WTF_143: -1279290682238993157
+      WTF_144: -5225946071319252961
+      WTF_145: 679211009593189614
+      WTF_146: 4740596895463230396
+      WTF_147: 3983306295523934990
+      WTF_148: -7058191198423121697
+      WTF_149: 5742886824509868992
+      WTF_15: 7288942975479001518
+      WTF_150: -2150912426310333925
+      WTF_151: -4234849235486455915
+      WTF_152: 5721969109302402573
+      WTF_153: -6116706879766679537
+      WTF_154: 7698226698439917122
+      WTF_155: -6718212806917568754
+      WTF_156: 7468151271184450122
+      WTF_157: -4760746805755820233
+      WTF_158: -4038248985549481326
+      WTF_159: 2476932298566005061
+      WTF_16: 1291522011607767620
+      WTF_160: 2532020937613434334
+      WTF_161: -6882092556918826596
+      WTF_162: -8369874422536402258
+      WTF_163: 6004368302501401186
+      WTF_164: -6789068016243372127
+      WTF_165: 7365020498981520244
+      WTF_166: 1481600013402877203
+      WTF_167: -2073029619796889635
+      WTF_168: -4837199341277977866
+      WTF_169: -1491693622165759478
+      WTF_17: 1053109781056557641
+      WTF_170: -5780719937911171386
+      WTF_171: 5522009935734165195
+      WTF_172: -5236973547444094016
+      WTF_173: -605006328721859691
+      WTF_174: 6361058255761398976
+      WTF_175: 2762991676257749121
+      WTF_176: -4002614286113799569
+      WTF_177: 1267630810458789526
+      WTF_178: 1125602867581627724
+      WTF_179: -2211519904779345628
+      WTF_18: -4702320416043702315
+      WTF_180: -3363772348280620572
+      WTF_181: 7859243520391031442
+      WTF_182: -7713177085903038495
+      WTF_183: -7202132263453296692
+      WTF_184: 3654939209056656076
+      WTF_185: 976611392091908737
+      WTF_186: -362349518436677885
+      WTF_187: -4804097905994999266
+      WTF_188: -8513352998936769227
+      WTF_189: 6057779110114923996
+      WTF_19: 3832697495596546363
+      WTF_190: -2995045612884961986
+      WTF_191: 4418150803927069078
+      WTF_192: 1817223892928202423
+      WTF_193: -4883014842837580993
+      WTF_2: 2729871418547346837
+      WTF_20: 6391190200781067803
+      WTF_21: 4622663255704980707
+      WTF_22: 870651623413893620
+      WTF_23: -4038788998805822831
+      WTF_24: -1074831499475560411
+      WTF_25: 2770193228830234574
+      WTF_26: -2566737542089758690
+      WTF_27: -5172024839526483419
+      WTF_28: -7967964917742853283
+      WTF_29: -7598223478973684692
+      WTF_3: -3387809192375458895
+      WTF_30: -1997518133374290886
+      WTF_31: -1427508488775803562
+      WTF_32: 3710528194813303977
+      WTF_33: 2330774241070161019
+      WTF_34: -403359188666416053
+      WTF_35: 811524198699609402
+      WTF_36: 6731980092304109308
+      WTF_37: 6643315757394582336
+      WTF_38: 4664025969006698498
+      WTF_39: -2592220954579715098
+      WTF_4: 4159092090244762481
+      WTF_40: 1448577301869184297
+      WTF_41: -8569797099067099603
+      WTF_42: 121211129776191142
+      WTF_43: 8820144840141479777
+      WTF_44: -8239697305281764077
+      WTF_45: 2752297922246440153
+      WTF_46: -2607342456056754292
+      WTF_47: 8974240531412578283
+      WTF_48: 4461151861537072558
+      WTF_49: -8773810617311003897
+      WTF_5: 2153129508180703621
+      WTF_50: 9024303262911241796
+      WTF_51: -6419700062089150911
+      WTF_52: 913947543838798352
+      WTF_53: 4964929275359203002
+      WTF_54: -6646979980681952535
+      WTF_55: -8255437995163757947
+      WTF_56: 6573749516882597197
+      WTF_57: 697457432289582202
+      WTF_58: 6212701392439744306
+      WTF_59: 6756950871243958796
+      WTF_6: 1008664239800456925
+      WTF_60: -6076952354243342935
+      WTF_61: 2082747644298879087
+      WTF_62: 4555818174284145536
+      WTF_63: -1470657528294679698
+      WTF_64: -6090502755475616539
+      WTF_65: -7475359980121849706
+      WTF_66: 2537722121231336130
+      WTF_67: -1987819265261353423
+      WTF_68: 5999032267390269151
+      WTF_69: 5178867044814267868
+      WTF_7: -3524713853228279079
+      WTF_70: -5981719768415913944
+      WTF_71: -8600109624018970058
+      WTF_72: 8974671904167369854
+      WTF_73: 7598016061045764101
+      WTF_74: 4762466608629656016
+      WTF_75: 8777593014984468790
+      WTF_76: -9040489935551475857
+      WTF_77: 3090263067651147616
+      WTF_78: 1930828695096673431
+      WTF_79: -3627267332108782000
+      WTF_8: -7810136368525584405
+      WTF_80: -2511408863671981152
+      WTF_81: -6160694418424614220
+      WTF_82: 4766710994993957776
+      WTF_83: 5489788422398361917
+      WTF_84: 8015766666904650772
+      WTF_85: -792178383995907555
+      WTF_86: -7607956203244060111
+      WTF_87: 3538032670835953827
+      WTF_88: -3686390510654989832
+      WTF_89: 8598867163364617624
+      WTF_9: -6554060209418553827
+      WTF_90: 9197976448428910444
+      WTF_91: -8119466791383113386
+      WTF_92: 7572857202922527401
+      WTF_93: 2007878343626413471
+      WTF_94: 225141096266299658
+      WTF_95: 5280424700101830366
+      WTF_96: 3748767222723594672
+      WTF_97: 9117678222177582066
+      WTF_98: 6792533347228120309
+      WTF_99: -6392073108681363109
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

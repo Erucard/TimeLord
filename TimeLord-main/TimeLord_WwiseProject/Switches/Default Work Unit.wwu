@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{38674EF5-F1C0-47D9-BE69-07F889543C1F}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{38674EF5-F1C0-47D9-BE69-07F889543C1F}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="LocationSwitch" ID="{101F60E7-C538-48C5-8648-B59937A98246}">
+					<ChildrenList>
+						<Switch Name="Forest" ID="{87105F8E-2938-404C-8D2B-A446D60C2C12}"/>
+						<Switch Name="Castle" ID="{B7D0B33F-D74E-4EE0-BB71-395101A906F0}"/>
+						<Switch Name="Boss" ID="{95570A47-8C01-4044-9975-10861FD2E0C4}"/>
+						<Switch Name="Menu" ID="{EEC93925-C3F1-48C4-8829-57444AA306D0}"/>
+						<Switch Name="Future" ID="{0974173E-38EA-449E-B72D-408DFEA18D77}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="SurfaceSwitch" ID="{023C3664-E247-42E0-B616-163E149A869D}">
+					<ChildrenList>
+						<Switch Name="Grass" ID="{F681DCC2-E4B2-4650-8EA1-8778657F8A24}"/>
+						<Switch Name="Stone" ID="{CF1FA397-F5EE-491B-9E05-47DFDC97EF13}"/>
+						<Switch Name="Wood" ID="{736991A7-F77D-420D-9A0F-2A07E2A47BF4}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

@@ -1,0 +1,1063 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache/Windows</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{4EB95D2F-555D-68F6-BE10-784C847A48F1}">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="701271915" Name="MasterLIM" LibName="Wwise Peak Limiter" LibId="7208963"/>
+					<Plugin Id="2187203033" Name="METERSFX" LibName="Wwise Meter" LibId="8454147"/>
+				</ShareSets>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="612772313" Name="AmbienceBus"/>
+				<Bus Id="661188923" Name="EnemyBus"/>
+				<Bus Id="1320062728" Name="MusicAmbienceBus"/>
+				<Bus Id="1378911144" Name="BossBus"/>
+				<Bus Id="2886307548" Name="MusicBus"/>
+				<Bus Id="3803692087" Name="Master Audio Bus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="701271915"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803850708" Name="SFXBus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2187203033"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3966895392" Name="PlayerBus"/>
+				<Bus Id="4265751065" Name="MiscBus"/>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="131068444" Name="BossHealth"/>
+				<GameParameter Id="151362964" Name="PlayerHealth"/>
+				<GameParameter Id="716936775" Name="DuckRTPC"/>
+				<GameParameter Id="2303860611" Name="BossSpeed"/>
+				<GameParameter Id="2549870240" Name="LevelProgress"/>
+				<GameParameter Id="3200511564" Name="MasterTime"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="1537262887" Name="TimeFreeze">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="814666100" Name="TimeFrozen"/>
+						<State Id="4059012047" Name="TimeNormal"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="4091656514" Name="GameState">
+					<States>
+						<State Id="702482391" Name="Game"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2607556080" Name="Menu"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="3143981078" Name="SurfaceSwitch">
+					<Switches>
+						<Switch Id="1216965916" Name="Stone"/>
+						<Switch Id="2058049674" Name="Wood"/>
+						<Switch Id="4248645337" Name="Grass"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3950492044" Name="LocationSwitch">
+					<Switches>
+						<Switch Id="129146593" Name="Castle"/>
+						<Switch Id="491961918" Name="Forest"/>
+						<Switch Id="1560169506" Name="Boss"/>
+						<Switch Id="2607556080" Name="Menu"/>
+						<Switch Id="3817728376" Name="Future"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{9129B603-67C9-4E58-65CE-2A8CE2D516C4}">
+			<ShortName>main</ShortName>
+			<Path>main.bnk</Path>
+			<Media>
+				<File Id="8553583" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_0895F1C6.wem</CachePath>
+				</File>
+				<File Id="18312362" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-30 171750].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-30 171750]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="25495489" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 163853].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 163853]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="34036567" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 4 [2025-05-27 162515].wav</ShortName>
+					<CachePath>SFX/EXP 4 [2025-05-27 162515]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="34445641" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114739].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114739]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="36605020" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114311].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114311]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="76300061" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXPAMB [2025-05-27 121207].wav</ShortName>
+					<CachePath>SFX/EXPAMB [2025-05-27 121207]_314DCA87.wem</CachePath>
+				</File>
+				<File Id="80376151" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_4A3498B7.wem</CachePath>
+				</File>
+				<File Id="82880604" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112108].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112108]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="83707118" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Outside.wav</ShortName>
+					<CachePath>SFX/Outside_56CEF360.wem</CachePath>
+				</File>
+				<File Id="96968799" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114041].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114041]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="101188165" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114050].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114050]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="107781905" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114938].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114938]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="114986764" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114453].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114453]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="121850830" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXPAMB [2025-05-27 120511].wav</ShortName>
+					<CachePath>SFX/EXPAMB [2025-05-27 120511]_EF0BE739.wem</CachePath>
+				</File>
+				<File Id="125632058" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 163856].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 163856]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="127853083" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112051].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112051]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="128145155" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 4 [2025-05-27 162539].wav</ShortName>
+					<CachePath>SFX/EXP 4 [2025-05-27 162539]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="134682023" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 111923].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 111923]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="139292006" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114644].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114644]_89AC1F1E.wem</CachePath>
+				</File>
+				<File Id="143353966" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 4 [2025-05-27 162519].wav</ShortName>
+					<CachePath>SFX/EXP 4 [2025-05-27 162519]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="144436738" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114416].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114416]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="168136545" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114032].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114032]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="191433510" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 4 [2025-05-27 162416].wav</ShortName>
+					<CachePath>SFX/EXP 4 [2025-05-27 162416]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="194152259" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 6 [2025-05-29 112233].wav</ShortName>
+					<CachePath>SFX/EXP 6 [2025-05-29 112233]_56CEF360.wem</CachePath>
+				</File>
+				<File Id="195500610" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 122141].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 122141]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="197009554" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 0008 [2025-05-27 112114].wav</ShortName>
+					<CachePath>SFX/EXP 0008 [2025-05-27 112114]_5030AF85.wem</CachePath>
+				</File>
+				<File Id="227732912" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114308].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114308]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="241032543" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Future.wav</ShortName>
+					<CachePath>SFX/Future_56CEF360.wem</CachePath>
+				</File>
+				<File Id="255185264" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113559].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113559]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="263867939" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_5EF8CFF4.wem</CachePath>
+				</File>
+				<File Id="272677129" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114601].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114601]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="274891230" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Castle.wav</ShortName>
+					<CachePath>SFX/Castle_56CEF360.wem</CachePath>
+				</File>
+				<File Id="287654144" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112256].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112256]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="295067343" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 112001].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 112001]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="298777150" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114737].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114737]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="316752428" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114310].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114310]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="319616952" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 0008 [2025-05-27 112114].wav</ShortName>
+					<CachePath>SFX/EXP 0008 [2025-05-27 112114]_9F101E3C.wem</CachePath>
+				</File>
+				<File Id="351797744" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112102].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112102]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="368680117" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114305].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114305]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="382227984" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114205].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114205]_71D2AD33.wem</CachePath>
+				</File>
+				<File Id="386140568" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113553].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113553]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="401037668" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 113206].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 113206]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="405842343" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114201].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114201]_4935415C.wem</CachePath>
+				</File>
+				<File Id="409840604" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113556].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113556]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="423421773" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 164025].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 164025]_97A4E16F.wem</CachePath>
+				</File>
+				<File Id="426314682" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 111925].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 111925]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="435519949" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 122139].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 122139]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="447049533" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_D8C1A924.wem</CachePath>
+				</File>
+				<File Id="450425556" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114306].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114306]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="452900050" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 112007].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 112007]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="456682959" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113800].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113800]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="475755982" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114313].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114313]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="488805295" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113601].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113601]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="497860357" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114024].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114024]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="511038418" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXPAMB [2025-05-27 150033].wav</ShortName>
+					<CachePath>SFX/EXPAMB [2025-05-27 150033]_32605EEA.wem</CachePath>
+				</File>
+				<File Id="545462950" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114417].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114417]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="553848526" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113551].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113551]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="571618953" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113758].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113758]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="591744564" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114418].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114418]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="604555629" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 111927].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 111927]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="607038983" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113802].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113802]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="641987603" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 5 [2025-05-27 162415].wav</ShortName>
+					<CachePath>SFX/EXP 5 [2025-05-27 162415]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="649676001" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114038].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114038]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="655995574" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 164545].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 164545]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="659976977" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114029].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114029]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="666296546" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 112127].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 112127]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="666516970" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXPAMB [2025-05-27 120511].wav</ShortName>
+					<CachePath>SFX/EXPAMB [2025-05-27 120511]_1899CF0E.wem</CachePath>
+				</File>
+				<File Id="666616467" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_D28263EA.wem</CachePath>
+				</File>
+				<File Id="670070136" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 4 [2025-05-27 162413].wav</ShortName>
+					<CachePath>SFX/EXP 4 [2025-05-27 162413]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="695966575" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112049].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112049]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="732120737" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 114839].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 114839]_64EBC173.wem</CachePath>
+				</File>
+				<File Id="741862036" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 164025].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 164025]_CAC0DF36.wem</CachePath>
+				</File>
+				<File Id="758046969" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114035].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114035]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="785018943" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 112204].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 112204]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="800390016" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113554].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113554]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="801840253" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 112015].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 112015]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="806785125" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 114446].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 114446]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="835968526" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113558].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113558]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="844434873" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Fight.wav</ShortName>
+					<CachePath>SFX/Fight_56CEF360.wem</CachePath>
+				</File>
+				<File Id="846320217" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114945].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114945]_FECF1B7F.wem</CachePath>
+				</File>
+				<File Id="871678471" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114736].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114736]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="881734485" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_25B461E6.wem</CachePath>
+				</File>
+				<File Id="892510740" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Audio [2025-05-27 162249].wav</ShortName>
+					<CachePath>SFX/Audio [2025-05-27 162249]_1CF8200F.wem</CachePath>
+				</File>
+				<File Id="896424835" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 164025].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 164025]_1DC5C2F4.wem</CachePath>
+				</File>
+				<File Id="898148186" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113807].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113807]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="924352490" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 112242].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 112242]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="944340222" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113805].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113805]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="944765298" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114912].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114912]_56CEF360.wem</CachePath>
+				</File>
+				<File Id="953390689" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114203].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114203]_F81E1078.wem</CachePath>
+				</File>
+				<File Id="968883936" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114644].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114644]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="979250629" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114552].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114552]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="984498376" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113809].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113809]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1006502442" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 122138].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 122138]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1008296471" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114235].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114235]_746713F5.wem</CachePath>
+				</File>
+				<File Id="1015028277" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 113552].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 113552]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1028151105" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 2 [2025-05-27 113804].wav</ShortName>
+					<CachePath>SFX/EXP 2 [2025-05-27 113804]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1028548121" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 114945].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 114945]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1044731119" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 164025].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 164025]_3B96AD4A.wem</CachePath>
+				</File>
+				<File Id="1061448631" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 163855].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 163855]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1062465766" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP [2025-05-27 113813].wav</ShortName>
+					<CachePath>SFX/EXP [2025-05-27 113813]_8E324C96.wem</CachePath>
+				</File>
+				<File Id="1070123078" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>EXP 3 [2025-05-27 114045].wav</ShortName>
+					<CachePath>SFX/EXP 3 [2025-05-27 114045]_8E324C96.wem</CachePath>
+				</File>
+			</Media>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="958803326" Name="BossDIST" LibName="Wwise Guitar Distortion" LibId="8257539"/>
+					<Plugin Id="1416967478" Name="All_Buttons_IN" LibName="Wwise Compressor" LibId="7077891"/>
+				</ShareSets>
+			</Plugins>
+			<Events>
+				<Event Id="1168024830" Name="BossAttackMelee" MaxAttenuation="500" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3131012571" Name="BossAttackRanged" MaxAttenuation="500" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3624564103" Name="BossDamaged" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.32160997" DurationMax="0.41800454">
+					<MediaRefs>
+						<MediaRef Id="25495489"/>
+						<MediaRef Id="125632058"/>
+						<MediaRef Id="1061448631"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1481017468" Name="BossDeath" MaxAttenuation="500" DurationType="OneShot" DurationMin="9.264785" DurationMax="9.264785">
+					<MediaRefs>
+						<MediaRef Id="655995574"/>
+					</MediaRefs>
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="958803326"/>
+							<PluginRef Id="1416967478"/>
+						</ShareSets>
+					</PluginRefs>
+				</Event>
+				<Event Id="961854946" Name="BossEmote" MaxAttenuation="500" DurationType="OneShot" DurationMin="0" DurationMax="6.0473843">
+					<MediaRefs>
+						<MediaRef Id="423421773"/>
+						<MediaRef Id="741862036"/>
+						<MediaRef Id="896424835"/>
+						<MediaRef Id="1044731119"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2672664372" Name="BossInit" MaxAttenuation="500" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="944765298"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2432628821" Name="BossLocomotion" MaxAttenuation="500" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="423421773"/>
+						<MediaRef Id="741862036"/>
+						<MediaRef Id="896424835"/>
+						<MediaRef Id="944765298"/>
+						<MediaRef Id="1044731119"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2885679139" Name="BossProjectileFire" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.9752381" DurationMax="2.2523355">
+					<MediaRefs>
+						<MediaRef Id="191433510"/>
+						<MediaRef Id="641987603"/>
+						<MediaRef Id="670070136"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4138701998" Name="BossProjectileHit" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.835941" DurationMax="1.0700907">
+					<MediaRefs>
+						<MediaRef Id="34036567"/>
+						<MediaRef Id="128145155"/>
+						<MediaRef Id="143353966"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4227081736" Name="BossProjectileMovement" MaxAttenuation="500" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="892510740"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3758720450" Name="Breakable" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3035572085" Name="ButtonHover" DurationType="OneShot" DurationMin="0.18160196" DurationMax="0.18160196">
+					<MediaRefs>
+						<MediaRef Id="846320217"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2952339447" Name="ButtonPress1" DurationType="OneShot" DurationMin="0.38283446" DurationMax="0.38283446">
+					<MediaRefs>
+						<MediaRef Id="107781905"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2952339444" Name="ButtonPress2" DurationType="OneShot" DurationMin="1.3003402" DurationMax="1.3003402">
+					<MediaRefs>
+						<MediaRef Id="1028548121"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="612075679" Name="Checkpoint" DurationType="OneShot" DurationMin="4.280467" DurationMax="4.6732783">
+					<MediaRefs>
+						<MediaRef Id="979250629"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1638984269" Name="CompanionAttack" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.2690291" DurationMax="1.5927486">
+					<MediaRefs>
+						<MediaRef Id="195500610"/>
+						<MediaRef Id="435519949"/>
+						<MediaRef Id="1006502442"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3420729706" Name="CompanionDamaged" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.63758963" DurationMax="0.7920123">
+					<MediaRefs>
+						<MediaRef Id="82880604"/>
+						<MediaRef Id="351797744"/>
+						<MediaRef Id="666296546"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="39258001" Name="CompanionDeath" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.5476203" DurationMax="0.78572226">
+					<MediaRefs>
+						<MediaRef Id="319616952"/>
+						<MediaRef Id="785018943"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1547116521" Name="CompanionJump" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.23848104" DurationMax="0.28476584">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="386140568"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="800390016"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2682954982" Name="CompanionLand" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.2497598" DurationMax="0.31233305">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="386140568"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="800390016"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="1846499130" Name="CompanionLocomotion" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.15507367" DurationMax="0.35489067">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="101188165"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+								<MediaRef Id="1070123078"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="456682959"/>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+								<MediaRef Id="1062465766"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="386140568"/>
+								<MediaRef Id="409840604"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="800390016"/>
+								<MediaRef Id="835968526"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2144693767" Name="EnemyAttack" MaxAttenuation="500" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2974701036" Name="EnemyDamaged" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.39862245" DurationMax="0.7867715">
+					<MediaRefs>
+						<MediaRef Id="144436738"/>
+						<MediaRef Id="545462950"/>
+						<MediaRef Id="591744564"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3249137159" Name="EnemyDeath" MaxAttenuation="500" DurationType="OneShot" DurationMin="2.7452025" DurationMax="3.7848754">
+					<MediaRefs>
+						<MediaRef Id="18312362"/>
+						<MediaRef Id="114986764"/>
+						<MediaRef Id="806785125"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2001717641" Name="EnemyEmote" MaxAttenuation="500" DurationType="OneShot" DurationMin="0" DurationMax="0.835941">
+					<MediaRefs>
+						<MediaRef Id="36605020"/>
+						<MediaRef Id="227732912"/>
+						<MediaRef Id="316752428"/>
+						<MediaRef Id="368680117"/>
+						<MediaRef Id="450425556"/>
+						<MediaRef Id="475755982"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3030856804" Name="EnemyLocomotion" MaxAttenuation="500" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="194152259"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3746717664" Name="EnemyWalking" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.292984" DurationMax="0.4211645">
+					<MediaRefs>
+						<MediaRef Id="8553583"/>
+						<MediaRef Id="80376151"/>
+						<MediaRef Id="263867939"/>
+						<MediaRef Id="447049533"/>
+						<MediaRef Id="666616467"/>
+						<MediaRef Id="881734485"/>
+						<MediaRef Id="1008296471"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4137697555" Name="FinalDoor" DurationType="OneShot" DurationMin="3.6223357" DurationMax="3.6223357">
+					<MediaRefs>
+						<MediaRef Id="272677129"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1910854296" Name="GameLowTime" DurationType="OneShot" DurationMin="0.38252482" DurationMax="0.38252482">
+					<MediaRefs>
+						<MediaRef Id="732120737"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4158285989" Name="GameOver" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1473573677" Name="GameShift" DurationType="OneShot" DurationMin="3.5062358" DurationMax="3.5062358">
+					<MediaRefs>
+						<MediaRef Id="968883936"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4058101365" Name="GameStart" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="3817728376"/>
+							<MediaRefs>
+								<MediaRef Id="511038418"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="129146593"/>
+							<MediaRefs>
+								<MediaRef Id="76300061"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="491961918" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="121850830"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="1560169506"/>
+							<MediaRefs>
+								<MediaRef Id="844434873"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="129146593"/>
+							<MediaRefs>
+								<MediaRef Id="274891230"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="491961918"/>
+							<MediaRefs>
+								<MediaRef Id="83707118"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3950492044" Id="3817728376"/>
+							<MediaRefs>
+								<MediaRef Id="241032543"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2409465559" Name="GameStop" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1776280627" Name="GameWin" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1447920996" Name="MenuStart" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="666516970"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1074254744" Name="MenuStop" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="4258961229" Name="PlayerAbilityFreeze" MaxAttenuation="500" DurationType="OneShot" DurationMin="3.5724037" DurationMax="3.5724037">
+					<MediaRefs>
+						<MediaRef Id="924352490"/>
+					</MediaRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1537262887" Id="814666100" Name="TimeFrozen"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3977202662" Name="PlayerAttackMelee" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.5834719" DurationMax="0.60658646">
+					<MediaRefs>
+						<MediaRef Id="134682023"/>
+						<MediaRef Id="426314682"/>
+						<MediaRef Id="604555629"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1528642147" Name="PlayerAttackRanged" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.1627891" DurationMax="1.4187301">
+					<MediaRefs>
+						<MediaRef Id="295067343"/>
+						<MediaRef Id="452900050"/>
+						<MediaRef Id="801840253"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2425977305" Name="PlayerBlock" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.0448979" DurationMax="1.0448979">
+					<MediaRefs>
+						<MediaRef Id="127853083"/>
+						<MediaRef Id="695966575"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4055688079" Name="PlayerDamaged" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.0062811" DurationMax="1.25">
+					<MediaRefs>
+						<MediaRef Id="82880604"/>
+						<MediaRef Id="351797744"/>
+						<MediaRef Id="666296546"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2525052962" Name="PlayerDash" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.42024395" DurationMax="1.021724">
+					<MediaRefs>
+						<MediaRef Id="382227984"/>
+						<MediaRef Id="405842343"/>
+						<MediaRef Id="953390689"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1656947812" Name="PlayerDeath" MaxAttenuation="500" DurationType="OneShot" DurationMin="1.1771677" DurationMax="1.2472563">
+					<MediaRefs>
+						<MediaRef Id="197009554"/>
+						<MediaRef Id="785018943"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="748400492" Name="PlayerInit" MaxAttenuation="500" DurationType="OneShot" DurationMin="2.1362357" DurationMax="2.1362357">
+					<MediaRefs>
+						<MediaRef Id="401037668"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4008126242" Name="PlayerJump" DurationType="OneShot" DurationMin="0.27236497" DurationMax="0.32522604">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="386140568"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="800390016"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="846198821" Name="PlayerLand" DurationType="OneShot" DurationMin="0.27236497" DurationMax="0.32522604">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="386140568"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="800390016"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2343802269" Name="PlayerLocomotion" DurationType="OneShot" DurationMin="0.20025583" DurationMax="0.4062519">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="1216965916" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="96968799"/>
+								<MediaRef Id="101188165"/>
+								<MediaRef Id="168136545"/>
+								<MediaRef Id="497860357"/>
+								<MediaRef Id="649676001"/>
+								<MediaRef Id="659976977"/>
+								<MediaRef Id="758046969"/>
+								<MediaRef Id="1070123078"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="2058049674"/>
+							<MediaRefs>
+								<MediaRef Id="456682959"/>
+								<MediaRef Id="571618953"/>
+								<MediaRef Id="607038983"/>
+								<MediaRef Id="898148186"/>
+								<MediaRef Id="944340222"/>
+								<MediaRef Id="984498376"/>
+								<MediaRef Id="1028151105"/>
+								<MediaRef Id="1062465766"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="3143981078" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="255185264"/>
+								<MediaRef Id="409840604"/>
+								<MediaRef Id="488805295"/>
+								<MediaRef Id="553848526"/>
+								<MediaRef Id="835968526"/>
+								<MediaRef Id="1015028277"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="708819110" Name="PlayerLowHealth" MaxAttenuation="500" DurationType="OneShot" DurationMin="0.78950113" DurationMax="1.0681406">
+					<MediaRefs>
+						<MediaRef Id="34445641"/>
+						<MediaRef Id="298777150"/>
+						<MediaRef Id="871678471"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3344349745" Name="PlayerTimeUnfreeze" MaxAttenuation="500" DurationType="OneShot" DurationMin="2.298798" DurationMax="2.298798">
+					<MediaRefs>
+						<MediaRef Id="287654144"/>
+					</MediaRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1537262887" Id="4059012047" Name="TimeNormal"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="370198400" Name="SmallClock" DurationType="OneShot" DurationMin="0.26645434" DurationMax="0.2994306">
+					<MediaRefs>
+						<MediaRef Id="139292006"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+			<GameParameters>
+				<GameParameter Id="2303860611" Name="BossSpeed"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="1537262887" Name="TimeFreeze">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="814666100" Name="TimeFrozen"/>
+						<State Id="4059012047" Name="TimeNormal"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="3143981078" Name="SurfaceSwitch">
+					<Switches>
+						<Switch Id="1216965916" Name="Stone"/>
+						<Switch Id="2058049674" Name="Wood"/>
+						<Switch Id="4248645337" Name="Grass"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3950492044" Name="LocationSwitch">
+					<Switches>
+						<Switch Id="129146593" Name="Castle"/>
+						<Switch Id="491961918" Name="Forest"/>
+						<Switch Id="1560169506" Name="Boss"/>
+						<Switch Id="2607556080" Name="Menu"/>
+						<Switch Id="3817728376" Name="Future"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{7EEA0B62-02CE-0C5C-BB2C-EEAD76345B75}</FileHash>
+</SoundBanksInfo>
